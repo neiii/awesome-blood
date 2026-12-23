@@ -456,6 +456,12 @@
       "description": "Pure-Blood (caps: []) CSS3 and Cascade Level 5 parser, selector matcher, and Bloom-filtered rule index."
     },
     {
+      "name": "blood-dotenv",
+      "category": "Libraries",
+      "url": "https://github.com/oieduardorabelo/blood-dotenv",
+      "description": "Reads environment variables with .env file fallback, or parses .env text directly, with a small CLI to get, set and run."
+    },
+    {
       "name": "blood-font-raster",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-font-raster",
@@ -558,6 +564,12 @@
       "description": "Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer."
     },
     {
+      "name": "BloodGraph",
+      "category": "Libraries",
+      "url": "https://github.com/oieduardorabelo/bloodgraph",
+      "description": "A typed graph runtime for durable workflows that survive a crash, inspired by LangGraph."
+    },
+    {
       "name": "BloodRDP",
       "category": "Libraries",
       "url": "https://github.com/orkuhh/bloodrdp",
@@ -604,6 +616,12 @@
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/mongo.blood",
       "description": "An early MongoDB client in pure Blood, with transactions, change streams, connection pooling and replica set failover."
+    },
+    {
+      "name": "openrouter-blood-sdk",
+      "category": "Libraries",
+      "url": "https://github.com/oieduardorabelo/openrouter-blood-sdk",
+      "description": "An unofficial OpenRouter SDK with chat, streaming, embeddings, images, audio, video, files and batches."
     },
     {
       "name": "parla",
