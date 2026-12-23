@@ -757,6 +757,12 @@
       "description": "Official instructions and checked examples that teach coding agents to write Blood."
     },
     {
+      "name": "Blood सीखो",
+      "category": "Resources",
+      "url": "https://github.com/TheAakashSingh/blood-seekho",
+      "description": "An unofficial Blood course in Hindi and Hinglish: ten tested lessons with JavaScript comparisons, real compiler errors and quizzes."
+    },
+    {
       "name": "blood-lang.org",
       "category": "Resources",
       "url": "https://blood-lang.org/",
