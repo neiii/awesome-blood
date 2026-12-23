@@ -128,6 +128,13 @@
       "description": "A proof-of-concept load-test runner that takes Apache JMeter .jmx plans and writes .jtl results."
     },
     {
+      "name": "blood-react-compiler",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/saadel/blood-react-compiler",
+      "description": "A pure-Blood auto-memoizing TSX/JSX React Compiler (910 KB native binary, 80 KB gzipped WASM with a live 3-pane browser playground), with HIR/SSA lowering, reactive scope inference, zero unsafe, and zero FFI in core."
+    },
+    {
       "name": "bpack",
       "category": "Programs",
       "subcategory": "Developer Tools",
