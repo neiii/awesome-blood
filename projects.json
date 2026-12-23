@@ -564,6 +564,12 @@
       "description": "An early pre-alpha Remote Desktop Protocol client library, with an example viewer. Its cryptography is unaudited."
     },
     {
+      "name": "blu",
+      "category": "Libraries",
+      "url": "https://github.com/cortesi/blu",
+      "description": "An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine."
+    },
+    {
       "name": "bpe",
       "category": "Libraries",
       "url": "https://github.com/superintelligenceco/bpe",
