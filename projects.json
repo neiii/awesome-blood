@@ -600,6 +600,12 @@
       "description": "An experimental SDK for the Inboxjot email API: send mail, manage contacts and campaigns, read inboxes and verify webhooks."
     },
     {
+      "name": "macml-blood",
+      "category": "Libraries",
+      "url": "https://github.com/pottekkat/macml-blood",
+      "description": "Apple's on-device text recognition, speech transcription, translation, language analysis and language model on macOS, ported from the Go library macml."
+    },
+    {
       "name": "mongo.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/mongo.blood",
