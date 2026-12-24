@@ -394,6 +394,13 @@
       "description": "A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric."
     },
     {
+      "name": "Santa vs Everybody",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/nathanqueme/santa-vs-everybody",
+      "description": "A 3D boxing game where Santa fights elves, a reindeer and two kids, compiled to WebAssembly and playable at santa-vs-everybody.vercel.app."
+    },
+    {
       "name": "Firefly",
       "category": "Programs",
       "subcategory": "Demos & Examples",
