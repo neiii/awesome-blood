@@ -604,6 +604,12 @@
       "description": "Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer."
     },
     {
+      "name": "Bloodcord",
+      "category": "Libraries",
+      "url": "https://github.com/Logan9312/Bloodcord",
+      "description": "A Discord library that stays close to Discord's own API, with typed slash commands, buttons and modals, automatic rate limiting and sharding, and an optional server cache."
+    },
+    {
       "name": "BloodGraph",
       "category": "Libraries",
       "url": "https://github.com/oieduardorabelo/bloodgraph",
