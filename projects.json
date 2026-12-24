@@ -510,6 +510,12 @@
       "description": "Pure-Blood (caps: []) CSS Block, IFC, Flexbox, Grid, Table, Float, and Positioned layout engine with pixel-grid rounding, per-node caching, CSS math sizing, and contain."
     },
     {
+      "name": "blood-webgl",
+      "category": "Libraries",
+      "url": "https://github.com/yusakman/blood-webgl",
+      "description": "WebGL2 bindings for Blood: an extern service for the calls a 3D scene needs, a checked constant table, and an in-VM record host that tests the call sequence without a browser."
+    },
+    {
       "name": "blood-metal",
       "category": "Libraries",
       "url": "https://github.com/0xZKnw/blood-metal",
