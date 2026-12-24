@@ -247,6 +247,13 @@
       "description": "Anomaly's package manager and build system for command-line tools, with JavaScript recipes and immutable installs."
     },
     {
+      "name": "undermind",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/eznix86/undermind",
+      "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
+    },
+    {
       "name": "Crypt",
       "category": "Programs",
       "subcategory": "Productivity",
@@ -359,6 +366,13 @@
       "description": "A text score sequencer and synthesizer that renders music to audio."
     },
     {
+      "name": "Systole",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/GabrielCoelhoCruz/systole",
+      "description": "A native macOS player for Spotify, Audius and local files, with timed lyrics and a small player in the menu bar."
+    },
+    {
       "name": "Apogee",
       "category": "Programs",
       "subcategory": "Games",
@@ -387,11 +401,25 @@
       "description": "A single-player sailing and trading game set in a deterministic island world, playable offline in the browser."
     },
     {
+      "name": "dropet",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/raythurman2386/dropet",
+      "description": "A tamagotchi-style blood-drop desktop pet: 120x80 pixel art that grows as you feed, poke and play with it, in the terminal, a native always-on-top widget and the browser."
+    },
+    {
       "name": "Marrow",
       "category": "Programs",
       "subcategory": "Games",
       "url": "https://github.com/Hona/marrow",
       "description": "A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric."
+    },
+    {
+      "name": "Blood Glass",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/cmdr-chara/blood-glass",
+      "description": "A macOS app that draws Liquid Glass from scratch in Blood and Metal, with draggable panes, a control gallery and pixel comparisons against macOS."
     },
     {
       "name": "Firefly",
@@ -454,10 +482,22 @@
       "description": "An early port of wgpu to pure Blood. It translates WGSL to IR but can't draw yet."
     },
     {
+      "name": "Blood Native",
+      "category": "Libraries",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native's renderer, and Expo runs and builds the app."
+    },
+    {
       "name": "Blood packages",
       "category": "Libraries",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg",
       "description": "The official package index: more than 90 libraries for UI, SQL, HTTP, data formats, compression, text, graphics and more."
+    },
+    {
+      "name": "blood-actor",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-actor",
+      "description": "Durable actors in SQLite or PostgreSQL that handle one message at a time and save state, messages and timers together. Experimental."
     },
     {
       "name": "blood-aws",
@@ -482,6 +522,12 @@
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-css",
       "description": "Pure-Blood (caps: []) CSS3 and Cascade Level 5 parser, selector matcher, and Bloom-filtered rule index."
+    },
+    {
+      "name": "blood-datastar",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-datastar",
+      "description": "An unofficial Datastar package that updates pages with HTML and signals over Blood's own HTTP server. Experimental."
     },
     {
       "name": "blood-dotenv",
@@ -514,6 +560,12 @@
       "description": "Pure-Blood geospatial format I/O for GeoJSON, FlatGeobuf, GeoPackage, Shapefile, KML/GPX, GeoTIFF/COG, and GeoParquet metadata."
     },
     {
+      "name": "blood-gltf",
+      "category": "Libraries",
+      "url": "https://github.com/yusakman/blood-gltf",
+      "description": "Pure-Blood (caps: []) glTF 2.0 / GLB reader: parses the JSON document and binary chunk, reads strided and normalized accessors, and interleaves a vertex stream a renderer can upload directly."
+    },
+    {
       "name": "blood-hnsw",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-hnsw",
@@ -524,6 +576,12 @@
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-html",
       "description": "Pure-Blood (caps: []) WHATWG HTML5 tokenizer, tree builder, DOM arena (SVG/MathML, template, Declarative Shadow DOM), and jsoup-style text/tag extraction."
+    },
+    {
+      "name": "blood-inertia",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-inertia",
+      "description": "An unofficial Inertia adapter for React, Vue and Svelte pages, with partial reloads and deferred props. Experimental."
     },
     {
       "name": "blood-inet",
@@ -580,6 +638,12 @@
       "description": "Pure-Blood (caps: []) DuckDB Quack v3 binary wire protocol codec with zero dependencies."
     },
     {
+      "name": "blood-raft",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-raft",
+      "description": "Raft consensus with elections, snapshots and a crash-safe file store; the core does no I/O, so you bring the network. Experimental."
+    },
+    {
       "name": "blood-s3fifo",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-s3fifo",
@@ -602,6 +666,12 @@
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-xlsx",
       "description": "Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer."
+    },
+    {
+      "name": "bloodbORM",
+      "category": "Libraries",
+      "url": "https://github.com/pabloprx/bloodborm",
+      "description": "Experimental SQLite schema migrations generated from Blood structs, as a library and command-line tool."
     },
     {
       "name": "Bloodcord",
@@ -646,10 +716,22 @@
       "description": "MongoDB's BSON and Extended JSON, with mapping to your own structs and strict limits for untrusted input."
     },
     {
+      "name": "clot",
+      "category": "Libraries",
+      "url": "https://github.com/michidk/clot",
+      "description": "Adds env-variable fallbacks, config files, validation rules, richer help and dynamic completions for six shells to std.cli."
+    },
+    {
       "name": "discord.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/discord.blood",
       "description": "A Discord bot library with typed gateway events, slash commands, interactive components, automatic sharding, optional Redis support and offline testing."
+    },
+    {
+      "name": "dreyri",
+      "category": "Libraries",
+      "url": "https://github.com/aoprisan/dreyri",
+      "description": "Live web apps in the style of Elm that run on the server and keep every open tab in sync, with no JavaScript to write. Experimental."
     },
     {
       "name": "gdblood",
@@ -710,6 +792,13 @@
       "category": "Libraries",
       "url": "https://github.com/anomalyco/psychoscript/tree/HEAD/blood",
       "description": "The pure-Blood version of Anomaly's confined, resumable JavaScript interpreter, with a CLI and C library."
+    },
+    {
+      "name": "Spatter",
+      "category": "Libraries",
+      "url": "https://github.com/rvcas/spatter",
+      "image": "https://raw.githubusercontent.com/rvcas/spatter/main/docs/public/spatter-icon.png",
+      "description": "A Drizzle-like typed SQL query builder and schema toolkit for PostgreSQL, MySQL, and SQLite built over Blood's sql service, with @derive tables, anonymous-struct inserts and patches, typed projections, and compile-time dialect checks."
     },
     {
       "name": "Strata",
