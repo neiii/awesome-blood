@@ -646,6 +646,12 @@
       "description": "A Discord bot library with typed gateway events, slash commands, interactive components, automatic sharding, optional Redis support and offline testing."
     },
     {
+      "name": "dreyri",
+      "category": "Libraries",
+      "url": "https://github.com/aoprisan/dreyri",
+      "description": "Live web apps in the style of Elm that run on the server and keep every open tab in sync, with no JavaScript to write. Experimental."
+    },
+    {
       "name": "gdblood",
       "category": "Libraries",
       "url": "https://github.com/Den1zzDev/gdblood",
