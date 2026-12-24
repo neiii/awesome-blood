@@ -324,6 +324,13 @@
       "description": "An experimental web browser for reading, with its own HTML, CSS and JavaScript engines."
     },
     {
+      "name": "BloodMesh",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/saahiyo/BloodMesh",
+      "description": "Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly."
+    },
+    {
       "name": "Blotion",
       "category": "Programs",
       "subcategory": "Media",
