@@ -460,6 +460,12 @@
       "description": "The official package index: more than 90 libraries for UI, SQL, HTTP, data formats, compression, text, graphics and more."
     },
     {
+      "name": "blood-actor",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-actor",
+      "description": "Durable actors in SQLite or PostgreSQL that handle one message at a time and save state, messages and timers together. Experimental."
+    },
+    {
       "name": "blood-aws",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-aws",
