@@ -604,6 +604,12 @@
       "description": "Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer."
     },
     {
+      "name": "bloodbORM",
+      "category": "Libraries",
+      "url": "https://github.com/pabloprx/bloodborm",
+      "description": "Experimental SQLite schema migrations generated from Blood structs, as a library and command-line tool."
+    },
+    {
       "name": "BloodGraph",
       "category": "Libraries",
       "url": "https://github.com/oieduardorabelo/bloodgraph",
