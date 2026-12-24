@@ -514,6 +514,12 @@
       "description": "Pure-Blood geospatial format I/O for GeoJSON, FlatGeobuf, GeoPackage, Shapefile, KML/GPX, GeoTIFF/COG, and GeoParquet metadata."
     },
     {
+      "name": "blood-gltf",
+      "category": "Libraries",
+      "url": "https://github.com/yusakman/blood-gltf",
+      "description": "Pure-Blood (caps: []) glTF 2.0 / GLB reader: parses the JSON document and binary chunk, reads strided and normalized accessors, and interleaves a vertex stream a renderer can upload directly."
+    },
+    {
       "name": "blood-hnsw",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-hnsw",
