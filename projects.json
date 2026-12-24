@@ -898,6 +898,12 @@
       "description": "Eclipse search view backed by ripgrep or bgrep, with multiline and regex search, replace with preview and file filters. Auto mode prefers bgrep."
     },
     {
+      "name": "paint2blood",
+      "category": "Tooling",
+      "url": "https://github.com/haalp/paint2blood",
+      "description": "Ports pure Python, Go, TypeScript and Rust functions to Blood, checks each against the original and benchmarks both. Written in Blood."
+    },
+    {
       "name": "Transfusion",
       "category": "Tooling",
       "url": "https://github.com/AfkaraLP/transfusion",
