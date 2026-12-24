@@ -624,6 +624,13 @@
       "description": "The pure-Blood version of Anomaly's confined, resumable JavaScript interpreter, with a CLI and C library."
     },
     {
+      "name": "Spatter",
+      "category": "Libraries",
+      "url": "https://github.com/rvcas/spatter",
+      "image": "https://raw.githubusercontent.com/rvcas/spatter/main/docs/public/spatter-icon.png",
+      "description": "A Drizzle-like typed SQL query builder and schema toolkit for PostgreSQL, MySQL, and SQLite built over Blood's sql service, with @derive tables, anonymous-struct inserts and patches, typed projections, and compile-time dialect checks."
+    },
+    {
       "name": "Strata",
       "category": "Libraries",
       "url": "https://github.com/OneNoted/blood-strata",
