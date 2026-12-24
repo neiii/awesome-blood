@@ -454,6 +454,12 @@
       "description": "An early port of wgpu to pure Blood. It translates WGSL to IR but can't draw yet."
     },
     {
+      "name": "Blood Native",
+      "category": "Libraries",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native's renderer, and Expo runs and builds the app."
+    },
+    {
       "name": "Blood packages",
       "category": "Libraries",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg",
