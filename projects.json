@@ -387,6 +387,13 @@
       "description": "A single-player sailing and trading game set in a deterministic island world, playable offline in the browser."
     },
     {
+      "name": "dropet",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/raythurman2386/dropet",
+      "description": "A tamagotchi-style blood-drop desktop pet: 120x80 pixel art that grows as you feed, poke and play with it, in the terminal, a native always-on-top widget and the browser."
+    },
+    {
       "name": "Marrow",
       "category": "Programs",
       "subcategory": "Games",
