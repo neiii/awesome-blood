@@ -317,6 +317,13 @@
       "description": "An unofficial Waybar module for Sennheiser MOMENTUM 5 headphones, with battery level and a control popup."
     },
     {
+      "name": "venna",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/turdutra/venna",
+      "description": "A self-hosted feed reader: streams served as RSS, taste profiles per stream with an LLM judge, feeds from pages without RSS, an MCP server and a Homarr widget. Feed addresses never reach an LLM or agent."
+    },
+    {
       "name": "Vixen",
       "category": "Programs",
       "subcategory": "Productivity",
