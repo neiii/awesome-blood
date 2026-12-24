@@ -526,6 +526,12 @@
       "description": "Pure-Blood (caps: []) WHATWG HTML5 tokenizer, tree builder, DOM arena (SVG/MathML, template, Declarative Shadow DOM), and jsoup-style text/tag extraction."
     },
     {
+      "name": "blood-inertia",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-inertia",
+      "description": "An unofficial Inertia adapter for React, Vue and Svelte pages, with partial reloads and deferred props. Experimental."
+    },
+    {
       "name": "blood-inet",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-inet",
