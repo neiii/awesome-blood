@@ -484,6 +484,12 @@
       "description": "Pure-Blood (caps: []) CSS3 and Cascade Level 5 parser, selector matcher, and Bloom-filtered rule index."
     },
     {
+      "name": "blood-datastar",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-datastar",
+      "description": "An unofficial Datastar package that updates pages with HTML and signals over Blood's own HTTP server. Experimental."
+    },
+    {
       "name": "blood-dotenv",
       "category": "Libraries",
       "url": "https://github.com/oieduardorabelo/blood-dotenv",
