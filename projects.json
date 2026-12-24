@@ -359,6 +359,13 @@
       "description": "A text score sequencer and synthesizer that renders music to audio."
     },
     {
+      "name": "Systole",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/GabrielCoelhoCruz/systole",
+      "description": "A native macOS player for Spotify, Audius and local files, with timed lyrics and a small player in the menu bar."
+    },
+    {
       "name": "Apogee",
       "category": "Programs",
       "subcategory": "Games",
