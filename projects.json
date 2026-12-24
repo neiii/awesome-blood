@@ -519,6 +519,12 @@
       "description": "Pure-Blood (caps: []) BM25 full-text search index with Roaring bitmap postings, positional phrase/slop, prefix/fuzzy queries, and Zstd segment persistence."
     },
     {
+      "name": "blood-brotli",
+      "category": "Libraries",
+      "url": "https://github.com/arch-fan/blood-brotli",
+      "description": "A Brotli encoder with levels 0 to 11, streams and dictionaries. It can also be built as a C library with the functions of libbrotlienc."
+    },
+    {
       "name": "blood-chargewire",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-chargewire",
