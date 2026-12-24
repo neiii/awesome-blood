@@ -765,6 +765,12 @@
       "description": "Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index with f32 FMA and i8x16 sdot SQ8 quantization, flat arenas, and binary serialization."
     },
     {
+      "name": "html-sanitizer.blood",
+      "category": "Libraries",
+      "url": "https://github.com/distortriver/html-sanitizer.blood",
+      "description": "Cleans untrusted HTML against an allowlist to prevent XSS, with policies for comments and rendered Markdown."
+    },
+    {
       "name": "humanize",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/humanize.blood",
@@ -775,6 +781,12 @@
       "category": "Libraries",
       "url": "https://github.com/inboxjot/inboxjot-blood",
       "description": "An experimental SDK for the Inboxjot email API: send mail, manage contacts and campaigns, read inboxes and verify webhooks."
+    },
+    {
+      "name": "libphonenumber.blood",
+      "category": "Libraries",
+      "url": "https://github.com/distortriver/libphonenumber.blood",
+      "description": "A port of Google's libphonenumber that parses, validates and formats phone numbers of every country."
     },
     {
       "name": "macml-blood",
@@ -824,6 +836,12 @@
       "category": "Libraries",
       "url": "https://github.com/OneNoted/blood-strata",
       "description": "A power-cut tolerant NOR flash journal for sensor readings, with a small file store."
+    },
+    {
+      "name": "telegram-bot.blood",
+      "category": "Libraries",
+      "url": "https://github.com/distortriver/telegram-bot.blood",
+      "description": "A Telegram Bot API library with every method and type, long polling, webhooks, file uploads and offline testing."
     },
     {
       "name": "temporal-blood",
