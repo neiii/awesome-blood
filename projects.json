@@ -580,6 +580,12 @@
       "description": "Pure-Blood (caps: []) DuckDB Quack v3 binary wire protocol codec with zero dependencies."
     },
     {
+      "name": "blood-raft",
+      "category": "Libraries",
+      "url": "https://github.com/logres-io/blood-raft",
+      "description": "Raft consensus with elections, snapshots and a crash-safe file store; the core does no I/O, so you bring the network. Experimental."
+    },
+    {
       "name": "blood-s3fifo",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-s3fifo",
