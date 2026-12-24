@@ -247,6 +247,13 @@
       "description": "Anomaly's package manager and build system for command-line tools, with JavaScript recipes and immutable installs."
     },
     {
+      "name": "undermind",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/eznix86/undermind",
+      "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
+    },
+    {
       "name": "Crypt",
       "category": "Programs",
       "subcategory": "Productivity",
