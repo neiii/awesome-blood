@@ -627,6 +627,12 @@
       "description": "Typed Apple Metal compute bindings, with precompiled kernels and benchmarks."
     },
     {
+      "name": "blood-oath",
+      "category": "Libraries",
+      "url": "https://github.com/baronunread/blood-oath",
+      "description": "Accounts and sign-in for Blood apps, in the spirit of Better Auth: passwords, sessions and GitHub sign-in in your own SQLite or PostgreSQL. Early, not for production."
+    },
+    {
       "name": "blood-pmtiles",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-pmtiles",
