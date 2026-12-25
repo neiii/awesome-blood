@@ -918,6 +918,18 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "blood-apidiff",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-apidiff",
+      "description": "Compares two versions of a Blood package and reports which API changes break its users, with rules checked against the compiler. Written in Blood."
+    },
+    {
+      "name": "blood-compat",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-compat",
+      "description": "Type-checks community projects with several Blood releases and compares the results, to show which ones a new release broke."
+    },
+    {
       "name": "blood-flake",
       "category": "Tooling",
       "url": "https://github.com/itsethandev/blood-flake",
