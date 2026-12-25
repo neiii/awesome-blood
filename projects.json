@@ -918,6 +918,12 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "blood-actionlint",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-actionlint",
+      "description": "Checks GitHub Actions workflow files, with actionlint's messages. Written in Blood."
+    },
+    {
       "name": "blood-apidiff",
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-apidiff",
@@ -958,6 +964,12 @@
       "category": "Tooling",
       "url": "https://github.com/MoviaQ/blood-repl",
       "description": "An interactive REPL for Blood: evaluates expressions, lets and top-level items one line at a time through blood run."
+    },
+    {
+      "name": "blood-repocheck",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-repocheck",
+      "description": "Checks workflows, Dockerfiles and Markdown links of a repository in one run. Written in Blood."
     },
     {
       "name": "blood-watchexec",
