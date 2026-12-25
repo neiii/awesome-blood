@@ -936,16 +936,34 @@
       "description": "A Nix flake for the Blood compiler and standard library on x86-64 Linux."
     },
     {
+      "name": "blood-hadolint",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-hadolint",
+      "description": "Finds common mistakes in Dockerfiles, using hadolint's rule codes. Written in Blood."
+    },
+    {
       "name": "blood-load",
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-load",
       "description": "Load-tests an HTTP server and reports requests per second, latency percentiles and errors. Written in Blood."
     },
     {
+      "name": "blood-lychee",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-lychee",
+      "description": "Finds broken links between files and headings in Markdown, without using the network. Written in Blood."
+    },
+    {
       "name": "blood-repl",
       "category": "Tooling",
       "url": "https://github.com/MoviaQ/blood-repl",
       "description": "An interactive REPL for Blood: evaluates expressions, lets and top-level items one line at a time through blood run."
+    },
+    {
+      "name": "blood-watchexec",
+      "category": "Tooling",
+      "url": "https://github.com/yuseferi/blood-watchexec",
+      "description": "Runs a command again whenever files change, and restarts servers. Written in Blood."
     },
     {
       "name": "BloodC",
