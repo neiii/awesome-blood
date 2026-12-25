@@ -599,6 +599,12 @@
       "description": "Pure-Blood Chargewire 1.0 HTTP/Arrow IPC SQL and ADBC server protocol library."
     },
     {
+      "name": "blood-contrib",
+      "category": "Libraries",
+      "url": "https://github.com/yuseferi/blood-contrib",
+      "description": "Community packages for Blood in one repository that takes pull requests."
+    },
+    {
       "name": "blood-css",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-css",
