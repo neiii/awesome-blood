@@ -919,6 +919,12 @@
       "description": "An experimental client for the PostShiba email API, with stubs for testing sends offline."
     },
     {
+      "name": "progress_bar",
+      "category": "Libraries",
+      "url": "https://github.com/satyakwok/progress_bar",
+      "description": "Progress bars and spinners for the terminal. Experimental."
+    },
+    {
       "name": "PsychoScript",
       "category": "Libraries",
       "url": "https://github.com/anomalyco/psychoscript/tree/HEAD/blood",
