@@ -707,6 +707,12 @@
       "description": "Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer."
     },
     {
+      "name": "Blood2D",
+      "category": "Libraries",
+      "url": "https://github.com/sapatevaibhav/blood2D",
+      "description": "A code-first 2D game framework for Android in Blood, with pure-Blood Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound."
+    },
+    {
       "name": "bloodbORM",
       "category": "Libraries",
       "url": "https://github.com/pabloprx/bloodborm",
