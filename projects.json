@@ -51,6 +51,13 @@
       "description": "Five small standalone programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer."
     },
     {
+      "name": "Bloodworms",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/blood-grimoire/bloodworms",
+      "description": "A registry-row validator written in Blood, fanned out by a Python host across parallel worker processes, with results cross-checked against an independent implementation."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -71,6 +78,13 @@
       "url": "https://github.com/OneNoted/blood-lantern",
       "image": "https://raw.githubusercontent.com/OneNoted/blood-lantern/HEAD/site/mark.svg",
       "description": "A local full-text search engine for source trees, manuals and archives, with saved indexes."
+    },
+    {
+      "name": "Mark of Blood",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/blood-grimoire/mark-of-blood",
+      "description": "A Stdio-only provenance stamper written in Blood: adds an FNV-1a checksum mark naming its handler to a document and verifies the mark later; the host owns all file access."
     },
     {
       "name": "mrkdwn",
@@ -138,6 +152,13 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/Den1zzDev/bliggity",
       "description": "An unofficial Blood fork and rewrite of ziggity, with in-process Git reads via bit and pure-Blood PR JSON parsing via bh."
+    },
+    {
+      "name": "Blood Presence",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/blood-grimoire/blood-presence",
+      "description": "A Stdio-only stance reader written in Blood: scans Blood source for the system services it uses and flags risky combinations such as network with filesystem."
     },
     {
       "name": "blood-jmeter",
@@ -238,6 +259,13 @@
       "url": "https://github.com/OneNoted/blood-rivet",
       "image": "https://raw.githubusercontent.com/OneNoted/blood-rivet/HEAD/site/icon.svg",
       "description": "A parametric solid modeler for parts, assemblies and technical drawings, with STL export."
+    },
+    {
+      "name": "Scent of Blood",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/blood-grimoire/scent-of-blood",
+      "description": "A Stdio-only secret scanner written in Blood: reports secret-shaped patterns by line, column and kind, and never echoes the matched text."
     },
     {
       "name": "Shuttle",
@@ -994,6 +1022,12 @@
       "category": "Tooling",
       "url": "https://github.com/cmdr-chara/blood-anything",
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
+    },
+    {
+      "name": "Blood Grimoire",
+      "category": "Tooling",
+      "url": "https://github.com/blood-grimoire/grimoire",
+      "description": "A registry and book of small capability-jailed Blood programs (spells), with an MCP server that lets agents list, inspect and run the cast spells inside their declared limits."
     },
     {
       "name": "blood-actionlint",
