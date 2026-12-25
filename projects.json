@@ -331,6 +331,13 @@
       "description": "An experimental web browser for reading, with its own HTML, CSS and JavaScript engines."
     },
     {
+      "name": "What's filling my Mac?",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/shivkodam/whats-filling-my-mac",
+      "description": "See what's filling up your Mac, explained in plain words. It can't delete anything."
+    },
+    {
       "name": "BloodMesh",
       "category": "Programs",
       "subcategory": "Media",
