@@ -162,6 +162,20 @@
       "description": "An unofficial Blood fork and rewrite of ziggity, with in-process Git reads via bit and pure-Blood PR JSON parsing via bh."
     },
     {
+      "name": "blood-browser",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces."
+    },
+    {
+      "name": "blood-infer",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/socialitehermit/blood-infer",
+      "description": "A local GGUF LLM inference engine written in Blood, with command-line and interactive chat modes."
+    },
+    {
       "name": "blood-jmeter",
       "category": "Programs",
       "subcategory": "Developer Tools",
@@ -175,6 +189,20 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/saadel/blood-react-compiler",
       "description": "A pure-Blood auto-memoizing TSX/JSX React Compiler (910 KB native binary, 80 KB gzipped WASM with a live 3-pane browser playground), with HIR/SSA lowering, reactive scope inference, zero unsafe, and zero FFI in core."
+    },
+    {
+      "name": "BloodLFM",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/shanmukh05/BloodLFM",
+      "description": "An inference engine for LiquidAI/LFM3-1.7B written in Blood, with an HTTP server and an interactive UI."
+    },
+    {
+      "name": "bloody-tokens",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/mixlayer/bloody-tokens",
+      "description": "A terminal chat client and OpenAI Responses API server for Qwen models, written in Blood, with CPU and Vulkan GPU execution."
     },
     {
       "name": "bpack",
@@ -252,12 +280,33 @@
       "description": "A native Apple Silicon LLM inference engine in Blood and Metal that runs up to 16 local agents on one shared prompt by reading the shared KV cache once per step, in a 491 KB binary with no network capability."
     },
     {
+      "name": "llama.blood (elberacasa)",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/elberacasa/llama.blood",
+      "description": "A GGUF LLM inference engine written in Blood, with a native CLI and server and a WebAssembly build of its core."
+    },
+    {
+      "name": "llama.blood (Traves-Theberge)",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Traves-Theberge/llama.blood",
+      "description": "A local LLM inference program written in Blood that loads GGUF models and runs from a CLI or a server."
+    },
+    {
       "name": "Lode",
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/OneNoted/blood-lode",
       "image": "https://raw.githubusercontent.com/OneNoted/blood-lode/HEAD/site/touch.png",
       "description": "An offline reader for Git history and object files."
+    },
+    {
+      "name": "MIT-CBA-Glimmer15-Blood",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ricfulop/MIT-CBA-Glimmer15-Blood",
+      "description": "An inference engine for Muse Glimmer 1.5 30B written in Blood with Apple Metal."
     },
     {
       "name": "Ridgeline",
@@ -296,6 +345,20 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/anomalyco/thorn",
       "description": "Anomaly's package manager and build system for command-line tools, with JavaScript recipes and immutable installs."
+    },
+    {
+      "name": "trellis-blood",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/0xZKnw/trellis-blood",
+      "description": "A macOS desktop app, local API server, and inference engine for Apple Silicon, written in Blood with Metal."
+    },
+    {
+      "name": "tusk",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ljt019/tusk",
+      "description": "A GPU inference engine written in Blood for Base Labs' SystemOne decision models."
     },
     {
       "name": "undermind",
@@ -428,6 +491,13 @@
       "url": "https://github.com/saahiyo/BloodMesh",
       "image": "https://raw.githubusercontent.com/saahiyo/BloodMesh/HEAD/docs/icon.svg",
       "description": "Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly."
+    },
+    {
+      "name": "Bloodshot",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood that combines 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing."
     },
     {
       "name": "Blotion",
