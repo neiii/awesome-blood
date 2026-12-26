@@ -200,6 +200,13 @@
       "description": "A WebAssembly workbench that traces exported values to the instructions and file offsets that produced them."
     },
     {
+      "name": "How bad is yours?",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/sim0wastaken/full-send/tree/HEAD/hbiy",
+      "description": "An offline scanner for Claude Code and Codex logs that scores five habits of your coding agents and writes rules to fix them, as a command-line tool and a WebAssembly web page."
+    },
+    {
       "name": "ichor",
       "category": "Programs",
       "subcategory": "Developer Tools",
@@ -1110,6 +1117,12 @@
       "category": "Tooling",
       "url": "https://github.com/anomalyco/tree-sitter-blood",
       "description": "The official Tree-sitter grammar, with the generated parser."
+    },
+    {
+      "name": "511 Requests in 26 Seconds",
+      "category": "Articles",
+      "url": "https://simonebova.com/en/writing/how-bad-is-yours",
+      "description": "How coding agents built a log scanner in Blood and called it done twice with 93% of the Codex logs missing, and what planting bugs in it on purpose did and didn't catch."
     },
     {
       "name": "A Language For Nobody",
