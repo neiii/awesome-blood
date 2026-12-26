@@ -37,6 +37,13 @@
       "description": "A streaming jq with bindings, reduce and foreach, update operators, formatters and a pure-Blood regex engine, built for NDJSON."
     },
     {
+      "name": "bledout",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ChaoticNebula5/bledout",
+      "description": "A timeline of when your Linux laptop was awake, asleep, off or died, with what sleep costs the battery, read from the systemd logs it already keeps."
+    },
+    {
       "name": "bless",
       "category": "Programs",
       "subcategory": "Command Line",
