@@ -535,6 +535,14 @@
       "description": "A macOS app that draws Liquid Glass from scratch in Blood and Metal, with draggable panes, a control gallery and pixel comparisons against macOS."
     },
     {
+      "name": "Blood Rain",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/ChannelMinusOne/rain",
+      "image": "https://raw.githubusercontent.com/ChannelMinusOne/rain/HEAD/page/icon.svg",
+      "description": "Red Matrix rain in the browser where every column is a poem, written while it falls by a language model of 638,976 numbers that runs in a 17 KB WebAssembly module."
+    },
+    {
       "name": "Firefly",
       "category": "Programs",
       "subcategory": "Demos & Examples",
