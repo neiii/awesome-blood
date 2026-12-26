@@ -1055,6 +1055,12 @@
       "description": "Apple's on-device text recognition, speech transcription, translation, language analysis and language model on macOS, ported from the Go library macml."
     },
     {
+      "name": "marrow",
+      "category": "Libraries",
+      "url": "https://github.com/codepawl/marrow",
+      "description": "A machine learning framework in Blood with tensors, autograd, neural network layers, optimizers, and tokenizers."
+    },
+    {
       "name": "mongo.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/mongo.blood",
