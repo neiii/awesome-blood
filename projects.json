@@ -223,6 +223,13 @@
       "description": "Tools for assembling, linking and testing small RISC-V firmware images."
     },
     {
+      "name": "llama.blood",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "description": "A native Apple Silicon LLM inference engine in Blood and Metal that runs up to 16 local agents on one shared prompt by reading the shared KV cache once per step, in a 491 KB binary with no network capability."
+    },
+    {
       "name": "Lode",
       "category": "Programs",
       "subcategory": "Developer Tools",
