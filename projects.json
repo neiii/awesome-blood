@@ -9,6 +9,13 @@
       "description": "A POSIX awk with SIMD field scanning and a built-in lazy DFA regex engine, benchmarked against mawk and gawk."
     },
     {
+      "name": "bcloc",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/caspiano/blood-cloc",
+      "description": "Counts code, comments and blank lines by language."
+    },
+    {
       "name": "bdu",
       "category": "Programs",
       "subcategory": "Command Line",
