@@ -284,6 +284,13 @@
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
     },
     {
+      "name": "Claret",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "description": "Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.",
+      "url": "https://github.com/TylerJNewman/claret"
+    },
+    {
       "name": "Crypt",
       "category": "Programs",
       "subcategory": "Productivity",
