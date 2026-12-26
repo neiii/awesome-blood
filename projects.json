@@ -125,6 +125,13 @@
       "description": "A small relational database that runs SQL queries over CSV files."
     },
     {
+      "name": "rook",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/raythurman2386/rook",
+      "description": "A Starship-compatible cross-shell prompt in pure Blood, with 112 modules, TOML config, presets and shell hooks."
+    },
+    {
       "name": "sennctl",
       "category": "Programs",
       "subcategory": "Command Line",
