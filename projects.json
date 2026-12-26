@@ -926,10 +926,22 @@
       "description": "Experimental typed i18n: a macro reads ICU or MessageFormat 2 messages at compile time, with plurals and number grouping for each locale."
     },
     {
+      "name": "partial_json",
+      "category": "Libraries",
+      "url": "https://github.com/satyakwok/partial_json",
+      "description": "Reads JSON while it is still arriving, one chunk at a time. Experimental."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
       "description": "An experimental client for the PostShiba email API, with stubs for testing sends offline."
+    },
+    {
+      "name": "progress_bar",
+      "category": "Libraries",
+      "url": "https://github.com/satyakwok/progress_bar",
+      "description": "Progress bars and spinners for the terminal. Experimental."
     },
     {
       "name": "PsychoScript",
