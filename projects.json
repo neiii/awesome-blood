@@ -73,6 +73,13 @@
       "description": "A local full-text search engine for source trees, manuals and archives, with saved indexes."
     },
     {
+      "name": "LeakCheck",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/build-on-blood/bloodline",
+      "description": "Scans a document for secrets before it goes out and reports line, kind and column, never the secret itself. Stdio-only and cross-verified against an independent Python implementation."
+    },
+    {
       "name": "mrkdwn",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -593,6 +600,12 @@
       "description": "A Brotli encoder with levels 0 to 11, streams and dictionaries. It can also be built as a C library with the functions of libbrotlienc."
     },
     {
+      "name": "blood-cages",
+      "category": "Libraries",
+      "url": "https://github.com/build-on-blood/blood-cages",
+      "description": "Drop-in caps: [] security cages for Blood: small pure-Blood libraries that each answer one security question and export the answer over the C ABI for Python, Node, Go or C hosts."
+    },
+    {
       "name": "blood-chargewire",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-chargewire",
@@ -1008,10 +1021,22 @@
       "description": "Compares two versions of a Blood package and reports which API changes break its users, with rules checked against the compiler. Written in Blood."
     },
     {
+      "name": "blood-bench",
+      "category": "Tooling",
+      "url": "https://github.com/build-on-blood/blood-bench",
+      "description": "A reproducible, hardware-tagged benchmark harness for Blood: every implementation of a workload must print byte-identical output before any timing is reported."
+    },
+    {
       "name": "blood-compat",
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-compat",
       "description": "Type-checks community projects with several Blood releases and compares the results, to show which ones a new release broke."
+    },
+    {
+      "name": "blood-factory",
+      "category": "Tooling",
+      "url": "https://github.com/build-on-blood/blood-factory",
+      "description": "A starter factory that turns declarative capability specs into compile-gated, byte-reproducible, tested Blood artifacts, with SHA-256 manifests and build receipts."
     },
     {
       "name": "blood-flake",
@@ -1048,6 +1073,18 @@
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-repocheck",
       "description": "Checks workflows, Dockerfiles and Markdown links of a repository in one run. Written in Blood."
+    },
+    {
+      "name": "blood-skills",
+      "category": "Tooling",
+      "url": "https://github.com/build-on-blood/blood-skills",
+      "description": "Coding-agent skills for writing, gating and verifying Blood projects: capability gates, reproducible builds, Wasm builds, benchmark receipts and install-blood adoption."
+    },
+    {
+      "name": "blood-wasm",
+      "category": "Tooling",
+      "url": "https://github.com/build-on-blood/blood-wasm",
+      "description": "WebAssembly target probes, starter templates and Node.js runtime checks for Blood, with measured results and dual-build byte-identical verification."
     },
     {
       "name": "blood-watchexec",
