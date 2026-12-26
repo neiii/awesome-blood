@@ -2,8 +2,52 @@
   "$schema": "./ignored.schema.json",
   "repositories": [
     {
+      "repository": "0xZKnw/bloodc",
+      "reason": "A Rust reimplementation from before Blood's compiler was public; supports only part of the language."
+    },
+    {
       "repository": "acoyfellow/spore",
       "reason": "Not written in Blood; includes a two-file Blood example."
+    },
+    {
+      "repository": "adonm/blood-chargewire",
+      "reason": "Archived; moved into adonm/blood-sql, which is listed."
+    },
+    {
+      "repository": "adonm/blood-css",
+      "reason": "Archived; moved into adonm/blood-web, which is listed."
+    },
+    {
+      "repository": "adonm/blood-geoio",
+      "reason": "Archived; moved into adonm/blood-geo, which is listed."
+    },
+    {
+      "repository": "adonm/blood-html",
+      "reason": "Archived; moved into adonm/blood-web, which is listed."
+    },
+    {
+      "repository": "adonm/blood-js",
+      "reason": "Archived; moved into adonm/blood-web, which is listed."
+    },
+    {
+      "repository": "adonm/blood-layout",
+      "reason": "Archived; moved into adonm/blood-web, which is listed."
+    },
+    {
+      "repository": "adonm/blood-pmtiles",
+      "reason": "Archived; moved into adonm/blood-geo, which is listed."
+    },
+    {
+      "repository": "adonm/blood-quack-wire",
+      "reason": "Archived; moved into adonm/blood-sql, which is listed."
+    },
+    {
+      "repository": "adonm/blood-s3fifo",
+      "reason": "Archived; moved into adonm/blood-data, which is listed."
+    },
+    {
+      "repository": "AfkaraLP/transfusion",
+      "reason": "A Rust reimplementation from before Blood's compiler was public; targets Blood 0.0.2."
     },
     {
       "repository": "anomalyco/baku",
@@ -106,8 +150,16 @@
       "reason": "A personal notes site with a short page about Blood."
     },
     {
+      "repository": "southpolesteve/first-blood",
+      "reason": "A one-file demo that hashes text on Cloudflare Workers."
+    },
+    {
       "repository": "soyukke/zenn",
       "reason": "Its Blood article is listed by its zenn.dev URL; the rest of the repository is unrelated."
+    },
+    {
+      "repository": "third774/violet-blood",
+      "reason": "A very small VioletOS sketch: a few lines of Blood over a C adapter."
     },
     {
       "repository": "tombell/dragoon",
@@ -128,6 +180,14 @@
     {
       "repository": "youngjunning/youngjunning.com",
       "reason": "A personal site that bookmarks blood-lang.org."
+    },
+    {
+      "repository": "yuseferi/blood-lychee",
+      "reason": "A small partial port of lychee that skips links to websites."
+    },
+    {
+      "repository": "yuseferi/blood-repocheck",
+      "reason": "A thin wrapper around blood-actionlint, blood-hadolint and blood-lychee."
     }
   ]
 }
