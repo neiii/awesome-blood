@@ -371,6 +371,14 @@
       "description": "See what's filling up your Mac, explained in plain words. It can't delete anything."
     },
     {
+      "name": "Artery",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/DuoSRX/artery",
+      "image": "https://raw.githubusercontent.com/DuoSRX/artery/HEAD/docs/icon.png",
+      "description": "A native macOS menu bar audio mixer with per-app volume, output routing, chat balance and multitrack WAV recording."
+    },
+    {
       "name": "BloodMesh",
       "category": "Programs",
       "subcategory": "Media",
