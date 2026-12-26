@@ -1187,7 +1187,7 @@
       "url": "https://github.com/build-on-blood/blood-bench",
       "description": "A reproducible, hardware-tagged benchmark harness for Blood: every implementation of a workload must print byte-identical output before any timing is reported."
     },
-{
+  {
       "name": "blood-bindgen",
       "category": "Tooling",
       "url": "https://github.com/DiegoCraft26/blood-bindgen",
