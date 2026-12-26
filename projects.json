@@ -1113,6 +1113,12 @@
       "description": "An unofficial, experimental Blood compiler written in Rust, for native code and WebAssembly. Documented in French."
     },
     {
+      "name": "bloodup",
+      "category": "Tooling",
+      "url": "https://github.com/gonzalogjuka/bloodup",
+      "description": "Installs, updates and switches Blood versions on Windows, and checks what is missing to build programs. Unofficial, written in Go."
+    },
+    {
       "name": "Editor support",
       "category": "Tooling",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/editors",
