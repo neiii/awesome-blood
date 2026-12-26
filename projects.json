@@ -1027,6 +1027,13 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "Blood Oath",
+      "category": "Tooling",
+      "url": "https://github.com/komplexkonjugat/blood-oath",
+      "image": "https://raw.githubusercontent.com/komplexkonjugat/blood-oath/gh-pages/favicon.svg",
+      "description": "Formal contract verifier and zero-dependency dependent-type proof kernel written in Blood that proves linked BIR functions or produces concrete failing inputs, with an independent Lean 4 and nanoda certified core."
+    },
+    {
       "name": "blood-actionlint",
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-actionlint",
