@@ -80,6 +80,13 @@
       "description": "A rewrite of GNU tree in pure Blood that prints directory trees with tree's flags, sorting and colour control."
     },
     {
+      "name": "ccsync",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
+      "description": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI."
+    },
+    {
       "name": "envbro",
       "category": "Programs",
       "subcategory": "Command Line",
