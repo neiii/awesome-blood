@@ -788,6 +788,12 @@
       "description": "A typed graph runtime for durable workflows that survive a crash, inspired by LangGraph."
     },
     {
+      "name": "BloodModel",
+      "category": "Libraries",
+      "url": "https://github.com/snkh0111/BloodModel",
+      "description": "Native Blood library for multi-criteria decision making with min-max normalization, Shannon entropy weighting, and TOPSIS, verified against high-precision Python Decimal references."
+    },
+    {
       "name": "BloodRDP",
       "category": "Libraries",
       "url": "https://github.com/orkuhh/bloodrdp",
