@@ -65,6 +65,14 @@
       "description": "Five small standalone programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer."
     },
     {
+      "name": "bloodkit",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ilyasakin/bloodkit",
+      "image": "https://raw.githubusercontent.com/ilyasakin/bloodkit/HEAD/docs/assets/bloodkit-icon.png",
+      "description": "A sandboxed virtual Bash shell and in-memory VFS in pure Blood (caps: [], zero unsafe) with native CLI, C ABI, and a zero-import WebAssembly playground at ilyasakin.dev/bloodkit."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -490,6 +498,14 @@
       "description": "Minesweeper with a no-guess assist, interface included. Playable in the browser at cleto.dev/bloodbender."
     },
     {
+      "name": "blooddoom",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/ilyasakin/blooddoom",
+      "image": "https://raw.githubusercontent.com/ilyasakin/blooddoom/HEAD/docs/assets/blooddoom-icon.png",
+      "description": "A DOOM .wad engine from scratch in pure Blood (caps: [], zero unsafe) with a 294 KB zero-import WebAssembly build, native ANSI terminal host, and live demo at ilyasakin.dev/blooddoom."
+    },
+    {
       "name": "Bonk",
       "category": "Programs",
       "subcategory": "Games",
@@ -868,6 +884,13 @@
       "category": "Libraries",
       "url": "https://github.com/hlix-ai/bloody-agents",
       "description": "Blood-native framework for durable agents, workflows and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify and Deno."
+    },
+    {
+      "name": "bloodywasm",
+      "category": "Libraries",
+      "url": "https://github.com/ilyasakin/bloodywasm",
+      "image": "https://raw.githubusercontent.com/ilyasakin/bloodywasm/HEAD/docs/assets/bloodywasm-icon.png",
+      "description": "A pure-Blood (caps: [], zero unsafe) WebAssembly 1.0 and WASI Preview 1 runtime with 100% W3C spec conformance, native CLI, C ABI, and zero-import Wasm-in-Wasm playground at ilyasakin.dev/bloodywasm."
     },
     {
       "name": "blu",
