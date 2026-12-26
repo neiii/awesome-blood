@@ -125,6 +125,13 @@
       "description": "A small relational database that runs SQL queries over CSV files."
     },
     {
+      "name": "runut",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/satyakwok/runut",
+      "description": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen."
+    },
+    {
       "name": "sennctl",
       "category": "Programs",
       "subcategory": "Command Line",
