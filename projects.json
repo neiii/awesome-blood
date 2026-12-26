@@ -807,6 +807,12 @@
       "description": "A mesh BVH for raycasts, mouse picking, closest points and collision tests, with scenes of many meshes and a browser demo."
     },
     {
+      "name": "bloody-agents",
+      "category": "Libraries",
+      "url": "https://github.com/hlix-ai/bloody-agents",
+      "description": "Blood-native framework for durable agents, workflows and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify and Deno."
+    },
+    {
       "name": "blu",
       "category": "Libraries",
       "url": "https://github.com/cortesi/blu",
