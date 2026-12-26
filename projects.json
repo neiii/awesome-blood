@@ -9,6 +9,13 @@
       "description": "A POSIX awk with SIMD field scanning and a built-in lazy DFA regex engine, benchmarked against mawk and gawk."
     },
     {
+      "name": "bcloc",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/caspiano/blood-cloc",
+      "description": "Counts code, comments and blank lines by language."
+    },
+    {
       "name": "bdu",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -35,6 +42,13 @@
       "subcategory": "Command Line",
       "url": "https://blood-lang.org/bjq",
       "description": "A streaming jq with bindings, reduce and foreach, update operators, formatters and a pure-Blood regex engine, built for NDJSON."
+    },
+    {
+      "name": "bledout",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ChaoticNebula5/bledout",
+      "description": "A timeline of when your Linux laptop was awake, asleep, off or died, with what sleep costs the battery, read from the systemd logs it already keeps."
     },
     {
       "name": "bless",
@@ -228,6 +242,13 @@
       "description": "A WebAssembly workbench that traces exported values to the instructions and file offsets that produced them."
     },
     {
+      "name": "How bad is yours?",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/sim0wastaken/full-send/tree/HEAD/hbiy",
+      "description": "An offline scanner for Claude Code and Codex logs that scores five habits of your coding agents and writes rules to fix them, as a command-line tool and a WebAssembly web page."
+    },
+    {
       "name": "ichor",
       "category": "Programs",
       "subcategory": "Developer Tools",
@@ -242,6 +263,13 @@
       "url": "https://github.com/OneNoted/blood-kestrel",
       "image": "https://raw.githubusercontent.com/OneNoted/blood-kestrel/HEAD/site/icon.svg",
       "description": "Tools for assembling, linking and testing small RISC-V firmware images."
+    },
+    {
+      "name": "llama.blood",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "description": "A native Apple Silicon LLM inference engine in Blood and Metal that runs up to 16 local agents on one shared prompt by reading the shared KV cache once per step, in a 491 KB binary with no network capability."
     },
     {
       "name": "llama.blood (elberacasa)",
@@ -331,6 +359,13 @@
       "url": "https://github.com/eznix86/undermind",
       "image": "https://raw.githubusercontent.com/eznix86/undermind/HEAD/art/logo.png",
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
+    },
+    {
+      "name": "Claret",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "description": "Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.",
+      "url": "https://github.com/TylerJNewman/claret"
     },
     {
       "name": "Crypt",
@@ -432,6 +467,14 @@
       "url": "https://github.com/shivkodam/whats-filling-my-mac",
       "image": "https://raw.githubusercontent.com/shivkodam/whats-filling-my-mac/HEAD/docs/icon.png",
       "description": "See what's filling up your Mac, explained in plain words. It can't delete anything."
+    },
+    {
+      "name": "Artery",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/DuoSRX/artery",
+      "image": "https://raw.githubusercontent.com/DuoSRX/artery/HEAD/docs/icon.png",
+      "description": "A native macOS menu bar audio mixer with per-app volume, output routing, chat balance and multitrack WAV recording."
     },
     {
       "name": "BloodMesh",
@@ -562,6 +605,14 @@
       "description": "A macOS app that draws Liquid Glass from scratch in Blood and Metal, with draggable panes, a control gallery and pixel comparisons against macOS."
     },
     {
+      "name": "Blood Rain",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/ChannelMinusOne/rain",
+      "image": "https://raw.githubusercontent.com/ChannelMinusOne/rain/HEAD/page/icon.svg",
+      "description": "Red Matrix rain in the browser where every column is a poem, written while it falls by a language model of 638,976 numbers that runs in a 17 KB WebAssembly module."
+    },
+    {
       "name": "Firefly",
       "category": "Programs",
       "subcategory": "Demos & Examples",
@@ -667,6 +718,12 @@
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-chargewire",
       "description": "Pure-Blood Chargewire 1.0 HTTP/Arrow IPC SQL and ADBC server protocol library."
+    },
+    {
+      "name": "blood-contrib",
+      "category": "Libraries",
+      "url": "https://github.com/yuseferi/blood-contrib",
+      "description": "Community packages for Blood in one repository that takes pull requests."
     },
     {
       "name": "blood-css",
@@ -858,6 +915,12 @@
       "description": "A typed graph runtime for durable workflows that survive a crash, inspired by LangGraph."
     },
     {
+      "name": "BloodModel",
+      "category": "Libraries",
+      "url": "https://github.com/snkh0111/BloodModel",
+      "description": "Native Blood library for multi-criteria decision making with min-max normalization, Shannon entropy weighting, and TOPSIS, verified against high-precision Python Decimal references."
+    },
+    {
       "name": "BloodRDP",
       "category": "Libraries",
       "url": "https://github.com/orkuhh/bloodrdp",
@@ -869,6 +932,12 @@
       "url": "https://github.com/lassenordahl/bloodvh",
       "image": "https://raw.githubusercontent.com/lassenordahl/bloodvh/HEAD/site/preview/apple-touch-icon.png",
       "description": "A mesh BVH for raycasts, mouse picking, closest points and collision tests, with scenes of many meshes and a browser demo."
+    },
+    {
+      "name": "bloody-agents",
+      "category": "Libraries",
+      "url": "https://github.com/hlix-ai/bloody-agents",
+      "description": "Blood-native framework for durable agents, workflows and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify and Deno."
     },
     {
       "name": "blu",
@@ -977,10 +1046,22 @@
       "description": "Experimental typed i18n: a macro reads ICU or MessageFormat 2 messages at compile time, with plurals and number grouping for each locale."
     },
     {
+      "name": "partial_json",
+      "category": "Libraries",
+      "url": "https://github.com/satyakwok/partial_json",
+      "description": "Reads JSON while it is still arriving, one chunk at a time. Experimental."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
       "description": "An experimental client for the PostShiba email API, with stubs for testing sends offline."
+    },
+    {
+      "name": "progress_bar",
+      "category": "Libraries",
+      "url": "https://github.com/satyakwok/progress_bar",
+      "description": "Progress bars and spinners for the terminal. Experimental."
     },
     {
       "name": "PsychoScript",
@@ -1066,6 +1147,13 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "Blood Oath",
+      "category": "Tooling",
+      "url": "https://github.com/komplexkonjugat/blood-oath",
+      "image": "https://raw.githubusercontent.com/komplexkonjugat/blood-oath/gh-pages/favicon.svg",
+      "description": "Formal contract verifier and zero-dependency dependent-type proof kernel written in Blood that proves linked BIR functions or produces concrete failing inputs, with an independent Lean 4 and nanoda certified core."
+    },
+    {
       "name": "blood-actionlint",
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-actionlint",
@@ -1076,6 +1164,12 @@
       "category": "Tooling",
       "url": "https://github.com/yuseferi/blood-apidiff",
       "description": "Compares two versions of a Blood package and reports which API changes break its users, with rules checked against the compiler. Written in Blood."
+    },
+    {
+      "name": "blood-bindgen",
+      "category": "Tooling",
+      "url": "https://github.com/DiegoCraft26/blood-bindgen",
+      "description": "Generates Blood bindings from a C header and verifies struct layouts and calls against C."
     },
     {
       "name": "blood-compat",
@@ -1132,6 +1226,12 @@
       "description": "An unofficial, experimental Blood compiler written in Rust, for native code and WebAssembly. Documented in French."
     },
     {
+      "name": "bloodup",
+      "category": "Tooling",
+      "url": "https://github.com/gonzalogjuka/bloodup",
+      "description": "Installs, updates and switches Blood versions on Windows, and checks what is missing to build programs. Unofficial, written in Go."
+    },
+    {
       "name": "Editor support",
       "category": "Tooling",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/editors",
@@ -1162,6 +1262,12 @@
       "category": "Tooling",
       "url": "https://github.com/anomalyco/tree-sitter-blood",
       "description": "The official Tree-sitter grammar, with the generated parser."
+    },
+    {
+      "name": "511 Requests in 26 Seconds",
+      "category": "Articles",
+      "url": "https://simonebova.com/en/writing/how-bad-is-yours",
+      "description": "How coding agents built a log scanner in Blood and called it done twice with 93% of the Codex logs missing, and what planting bugs in it on purpose did and didn't catch."
     },
     {
       "name": "A Language For Nobody",
