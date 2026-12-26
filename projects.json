@@ -58,6 +58,13 @@
       "description": "A terminal pager for fast navigation of large text and BGZF-compressed files."
     },
     {
+      "name": "bloodfetch",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/mortezaom/bloodfetch",
+      "description": "Shows OS, hardware and disk details next to your system's logo on Windows, Linux and macOS."
+    },
+    {
       "name": "Bloodground",
       "category": "Programs",
       "subcategory": "Command Line",
