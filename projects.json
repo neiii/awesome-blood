@@ -1239,6 +1239,12 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "Blood Anything (nazeeh111)",
+      "category": "Tooling",
+      "url": "https://github.com/nazeeh111/blood-anything",
+      "description": "Profiles an app to find functions worth porting to Blood, then compares output and speed against the original on the same inputs."
+    },
+    {
       "name": "Blood Oath",
       "category": "Tooling",
       "url": "https://github.com/komplexkonjugat/blood-oath",
