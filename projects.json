@@ -488,6 +488,14 @@
       "description": "A QR code designer that runs in the browser, with custom styles, contrast checks and PNG and SVG export. Works offline."
     },
     {
+      "name": "Traylit",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/PranshuBasak/Traylit",
+      "image": "https://raw.githubusercontent.com/PranshuBasak/Traylit/HEAD/assets/mark.png",
+      "description": "A Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+    },
+    {
       "name": "venna",
       "category": "Programs",
       "subcategory": "Productivity",
