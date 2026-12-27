@@ -927,6 +927,12 @@
       "description": "Raft consensus with elections, snapshots and a crash-safe file store; the core does no I/O, so you bring the network. Experimental."
     },
     {
+      "name": "blood-replay",
+      "category": "Libraries",
+      "url": "https://github.com/riccardomerolla/blood-replay",
+      "description": "Records the calls a service receives with one derive, then replays them offline in tests and stops the test when a call changes."
+    },
+    {
       "name": "blood-sql",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-sql",
