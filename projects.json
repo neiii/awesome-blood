@@ -664,6 +664,13 @@
       "description": "Red Matrix rain in the browser where every column is a poem, written as it falls by a very small language model."
     },
     {
+      "name": "bloodkey-rp2350",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/UnderLotus/bloodkey-rp2350",
+      "description": "Experimental FIDO2/CTAP2 Passkey and ClientPIN USB security key firmware written in stock Blood for Raspberry Pi RP2350 (Hazard3 RISC-V), verified with pkg/verify."
+    },
+    {
       "name": "Firefly",
       "category": "Programs",
       "subcategory": "Demos & Examples",
