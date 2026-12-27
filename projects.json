@@ -896,6 +896,12 @@
       "description": "Write NVIDIA GPU kernels in Blood, inspect their PTX and launch them through the CUDA driver API."
     },
     {
+      "name": "blood-mail",
+      "category": "Libraries",
+      "url": "https://github.com/simciudev/blood-mail",
+      "description": "Compose HTML and plain text email, send via SMTP or 11 provider APIs, and test with an in-memory outbox."
+    },
+    {
       "name": "blood-math3d",
       "category": "Libraries",
       "url": "https://github.com/yusakman/blood-math3d",
