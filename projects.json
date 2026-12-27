@@ -122,6 +122,13 @@
       "description": "An encrypted local vault for development keys that you and your coding agents can look up or inject into commands."
     },
     {
+      "name": "Iceblood",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/nicosuave/iceblood",
+      "description": "Analytical SQL query engine for Apache Iceberg tables on object storage, written in Blood."
+    },
+    {
       "name": "Lantern",
       "category": "Programs",
       "subcategory": "Command Line",
