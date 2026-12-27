@@ -868,6 +868,18 @@
       "description": "A DuckDB SQL parser, with the Quack and Chargewire protocols for serving queries to database clients."
     },
     {
+      "name": "blood-supercluster",
+      "category": "Libraries",
+      "url": "https://github.com/y0u-0/blood-supercluster",
+      "description": "Groups nearby map points into clusters: Mapbox's supercluster with its loading rewritten in Blood, as an npm package for browsers and Node."
+    },
+    {
+      "name": "blood-vad",
+      "category": "Libraries",
+      "url": "https://github.com/y0u-0/blood-vad",
+      "description": "Detects speech in live audio and recordings: Silero VAD as an npm package for browsers and Node, with a native library for servers."
+    },
+    {
       "name": "blood-wayland-shm",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-wayland-shm",
