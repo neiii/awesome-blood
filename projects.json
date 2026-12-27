@@ -1296,6 +1296,169 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "bloodsim",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/tejasnafde/bloodsim",
+      "description": "A deterministic fixed-step space flight simulation and snapshot codec written in Blood."
+    },
+    {
+      "name": "bbrain",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vilmerfrost/bbrain",
+      "description": "An offline local agent memory and codebase gap index written in Blood."
+    },
+    {
+      "name": "bmerge",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vilmerfrost/bmerge",
+      "description": "A speculative batch merge-train and poison-branch bisector written in Blood."
+    },
+    {
+      "name": "btest",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vilmerfrost/btest",
+      "description": "A native test runner for Python and Blood test suites written in Blood."
+    },
+    {
+      "name": "bloody-opinions",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/RaulSimpetru/bloody-opinions",
+      "description": "A cross-platform desktop app written in Blood for tracking agent questions and answers."
+    },
+    {
+      "name": "flow-lab",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/savasturkoglu1/flow-lab",
+      "description": "A browser particle flow field built with Blood WebAssembly SIMD and WebGL2."
+    },
+    {
+      "name": "bssh",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vilmerfrost/bssh",
+      "description": "A remote execution, content-addressed delta sync, and persistent session tool written in Blood."
+    },
+    {
+      "name": "plasma",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/grierj/plasma",
+      "description": "A Matrix chat client written in Blood."
+    },
+    {
+      "name": "bparquet",
+      "category": "Libraries",
+      "url": "https://github.com/RyanCallahan312/bparquet",
+      "description": "An Apache Parquet reader and writer in Blood with a command-line tool."
+    },
+    {
+      "name": "hemera",
+      "category": "Libraries",
+      "url": "https://github.com/aahmed-se/hemera",
+      "description": "A tensor and autograd engine written in Blood with a Python API and optional Metal and WebGPU backends."
+    },
+    {
+      "name": "blood-ontology",
+      "category": "Libraries",
+      "url": "https://github.com/thevilledev/blood-ontology",
+      "description": "An RDF, SPARQL 1.1 and OWL 2 RL engine written in Blood."
+    },
+    {
+      "name": "danube",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/crpier/danube",
+      "description": "A self-hosted CI/CD system with pipelines written in Blood."
+    },
+    {
+      "name": "rook",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/raythurman2386/rook",
+      "description": "A Starship-compatible cross-shell prompt written in Blood."
+    },
+    {
+      "name": "graphql-client.blood",
+      "category": "Libraries",
+      "url": "https://github.com/cjanietz/graphql-client.blood",
+      "description": "A typed GraphQL client for Blood with operation code generation."
+    },
+    {
+      "name": "sanguicord",
+      "category": "Libraries",
+      "url": "https://github.com/orkuhh/sanguicord",
+      "description": "A Discord API v10 library for Blood with typed events."
+    },
+    {
+      "name": "blood-resp",
+      "category": "Libraries",
+      "url": "https://github.com/euskadi31/blood-resp",
+      "description": "A Redis protocol (RESP2 and RESP3) library for Blood."
+    },
+    {
+      "name": "spark",
+      "category": "Tooling",
+      "url": "https://github.com/JayJamieson/spark",
+      "description": "An AWS Lambda runtime for Blood."
+    },
+    {
+      "name": "blood-esp",
+      "category": "Tooling",
+      "url": "https://github.com/nskier/blood-esp",
+      "description": "A bare-metal ESP32-C6 (RV32IMAC) toolchain, PAC and HAL for Blood."
+    },
+    {
+      "name": "dracula",
+      "category": "Libraries",
+      "url": "https://github.com/RanXom/dracula",
+      "description": "A small Express/Hono-style web framework for Blood built on pkg/http."
+    },
+    {
+      "name": "bloodfetch",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/mortezaom/bloodfetch",
+      "description": "A system information tool for Windows, Linux and macOS written in Blood."
+    },
+    {
+      "name": "devour",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/fahmiirsyadk/devour",
+      "description": "One program for logs, traces, metrics and uptime checks, written in Blood."
+    },
+    {
+      "name": "bloodstream",
+      "category": "Programs",
+      "subcategory": "Media",
+      "url": "https://github.com/erik-kroon/bloodstream",
+      "description": "A native macOS app for finding and streaming films and shows, written in Blood."
+    },
+    {
+      "name": "bloodtok",
+      "category": "Libraries",
+      "url": "https://github.com/shinokamix/bloodtok",
+      "description": "A BPE tokenizer written in Blood."
+    },
+    {
+      "name": "bts",
+      "category": "Libraries",
+      "url": "https://github.com/ErwinPawliczek/bts",
+      "description": "A time-series and columnar analytics library and CLI written in Blood."
+    },
+    {
+      "name": "blood-supercluster",
+      "category": "Libraries",
+      "url": "https://github.com/y0u-0/blood-supercluster",
+      "description": "A Blood port of the Supercluster map point-clustering library."
     }
   ]
 }
