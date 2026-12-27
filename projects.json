@@ -23,6 +23,13 @@
       "description": "A disk usage analyzer with an interactive streaming TUI and scriptable modes, including JSON and ncdu export, with totals that match du to the byte."
     },
     {
+      "name": "bdupes",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bdupes",
+      "description": "Finds files with the same content on Windows, without changing or deleting anything."
+    },
+    {
       "name": "bfd",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -58,6 +65,13 @@
       "description": "A terminal pager for fast navigation of large text and BGZF-compressed files."
     },
     {
+      "name": "bloodfetch",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/mortezaom/bloodfetch",
+      "description": "Shows OS, hardware and disk details next to your system's logo on Windows, Linux and macOS."
+    },
+    {
       "name": "Bloodground",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -73,11 +87,25 @@
       "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Try it at ilyasakin.dev/bloodkit."
     },
     {
+      "name": "bport",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bport",
+      "description": "Shows which program is using a port on Windows, and closes it after asking."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
       "url": "https://github.com/ishaan-jindal/btree",
       "description": "A rewrite of GNU tree that prints directory trees with tree's flags, sorting and colours."
+    },
+    {
+      "name": "bwho",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bwho",
+      "description": "Shows which program is using a file or folder on Windows, and closes it after asking."
     },
     {
       "name": "ccsync",
@@ -123,6 +151,20 @@
       "url": "https://github.com/OneNoted/blood-quarry",
       "image": "https://raw.githubusercontent.com/OneNoted/blood-quarry/HEAD/site/mark.svg",
       "description": "A small relational database that runs SQL queries over CSV files."
+    },
+    {
+      "name": "rook",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/raythurman2386/rook",
+      "description": "A Starship-compatible cross-shell prompt in pure Blood, with 112 modules, TOML config, presets and shell hooks."
+    },
+    {
+      "name": "runut",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/satyakwok/runut",
+      "description": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen."
     },
     {
       "name": "sennctl",
@@ -488,6 +530,14 @@
       "description": "A QR code designer that runs in the browser, with custom styles, contrast checks and PNG and SVG export. Works offline."
     },
     {
+      "name": "Traylit",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/PranshuBasak/Traylit",
+      "image": "https://raw.githubusercontent.com/PranshuBasak/Traylit/HEAD/assets/mark.png",
+      "description": "A Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+    },
+    {
       "name": "venna",
       "category": "Programs",
       "subcategory": "Productivity",
@@ -611,6 +661,14 @@
       "description": "A DOOM engine written from scratch that plays .wad files in the terminal or the browser, at ilyasakin.dev/blooddoom."
     },
     {
+      "name": "Bloodopolis",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/SuarezPM/bloodopolis",
+      "image": "https://raw.githubusercontent.com/SuarezPM/bloodopolis/HEAD/docs/social-card.png",
+      "description": "A port of the Micropolis city simulation that runs 1,000 cities at once in a browser tab, at bloodopolis.vercel.app."
+    },
+    {
       "name": "Bonk",
       "category": "Programs",
       "subcategory": "Games",
@@ -662,6 +720,13 @@
       "url": "https://github.com/ChannelMinusOne/rain",
       "image": "https://raw.githubusercontent.com/ChannelMinusOne/rain/HEAD/page/icon.svg",
       "description": "Red Matrix rain in the browser where every column is a poem, written as it falls by a very small language model."
+    },
+    {
+      "name": "bloodkey-rp2350",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/UnderLotus/bloodkey-rp2350",
+      "description": "Experimental FIDO2/CTAP2 Passkey and ClientPIN USB security key firmware written in stock Blood for Raspberry Pi RP2350 (Hazard3 RISC-V), verified with pkg/verify."
     },
     {
       "name": "Firefly",
@@ -868,6 +933,18 @@
       "description": "A DuckDB SQL parser, with the Quack and Chargewire protocols for serving queries to database clients."
     },
     {
+      "name": "blood-supercluster",
+      "category": "Libraries",
+      "url": "https://github.com/y0u-0/blood-supercluster",
+      "description": "Groups nearby map points into clusters: Mapbox's supercluster with its loading rewritten in Blood, as an npm package for browsers and Node."
+    },
+    {
+      "name": "blood-vad",
+      "category": "Libraries",
+      "url": "https://github.com/y0u-0/blood-vad",
+      "description": "Detects speech in live audio and recordings: Silero VAD as an npm package for browsers and Node, with a native library for servers."
+    },
+    {
       "name": "blood-wayland-shm",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-wayland-shm",
@@ -1003,6 +1080,12 @@
       "url": "https://github.com/Den1zzDev/gdblood",
       "image": "https://raw.githubusercontent.com/Den1zzDev/gdblood/HEAD/assets/gdblood.svg",
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
+    },
+    {
+      "name": "graphql-blood",
+      "category": "Libraries",
+      "url": "https://github.com/bl42/graphql-blood",
+      "description": "An experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing."
     },
     {
       "name": "hnsw",
@@ -1278,6 +1361,12 @@
       "category": "Resources",
       "url": "https://github.com/anomalyco/blood/tree/HEAD/skills/blood",
       "description": "Official instructions and checked examples that teach coding agents to write Blood."
+    },
+    {
+      "name": "Blood सीखो",
+      "category": "Resources",
+      "url": "https://github.com/TheAakashSingh/blood-seekho",
+      "description": "An unofficial Blood course in Hindi and Hinglish: fifteen tested lessons with JavaScript comparisons, real compiler errors and a rangoli drawn live by Blood."
     },
     {
       "name": "blood-lang.org",
