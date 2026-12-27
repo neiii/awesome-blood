@@ -1391,6 +1391,13 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "BloodKit — JavaScript & Wasm Release Toolkit",
+      "category": "Tooling",
+      "subcategory": "Release Automation",
+      "url": "https://github.com/z99wE/BloodKit",
+      "description": "Packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation. CLI + GitHub Action. MIT."
     }
   ]
 }
