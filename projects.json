@@ -1117,7 +1117,7 @@
       "category": "Libraries",
       "url": "https://github.com/dzmitrys-dev/kardio",
       "image": "https://raw.githubusercontent.com/dzmitrys-dev/kardio/HEAD/site/public/favicon.svg",
-      "description": "A pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches. Its HTTP server is still in development."
+      "description": "A pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches."
     },
     {
       "name": "libphonenumber.blood",
