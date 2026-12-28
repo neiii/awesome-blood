@@ -1057,6 +1057,12 @@
       "description": "A port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken."
     },
     {
+      "name": "capillary",
+      "category": "Libraries",
+      "url": "https://github.com/MiraBuildsAI/capillary",
+      "description": "An embedded graph database that keeps nodes and links on disk, with typed queries, shortest paths and a small part of Cypher. Early and experimental."
+    },
+    {
       "name": "clot",
       "category": "Libraries",
       "url": "https://github.com/michidk/clot",
