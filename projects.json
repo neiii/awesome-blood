@@ -122,6 +122,13 @@
       "description": "An encrypted local vault for development keys that you and your coding agents can look up or inject into commands."
     },
     {
+      "name": "harun",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ahmethacibalgil/harun",
+      "description": "Replays requests copied from browser DevTools as cURL, with the TLS, HTTP/2 and HTTP/3 fingerprint of that browser."
+    },
+    {
       "name": "Lantern",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -530,6 +537,13 @@
       "description": "A QR code designer that runs in the browser, with custom styles, contrast checks and PNG and SVG export. Works offline."
     },
     {
+      "name": "SpatterShot",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ahmethacibalgil/spattershot",
+      "description": "A screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it."
+    },
+    {
       "name": "Traylit",
       "category": "Programs",
       "subcategory": "Productivity",
@@ -854,6 +868,12 @@
       "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
     },
     {
+      "name": "blood-edict",
+      "category": "Libraries",
+      "url": "https://github.com/ahmethacibalgil/blood-edict",
+      "description": "Authorization with default-deny role and attribute rules, HTTP and MCP adapters, and policy checks built on pkg/verify."
+    },
+    {
       "name": "blood-font-raster",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-font-raster",
@@ -937,6 +957,12 @@
       "category": "Libraries",
       "url": "https://github.com/y0u-0/blood-supercluster",
       "description": "Groups nearby map points into clusters: Mapbox's supercluster with its loading rewritten in Blood, as an npm package for browsers and Node."
+    },
+    {
+      "name": "blood-tls-client",
+      "category": "Libraries",
+      "url": "https://github.com/ahmethacibalgil/blood-tls-client",
+      "description": "An HTTP client that reproduces browser TLS, HTTP/2 and HTTP/3 fingerprints, through a binding to the Go library tls-client."
     },
     {
       "name": "blood-vad",
