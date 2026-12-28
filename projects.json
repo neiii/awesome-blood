@@ -872,6 +872,13 @@
       "description": "Reads glTF 2.0 and GLB 3D models and prepares their vertices for a renderer."
     },
     {
+      "name": "blood-hangul",
+      "category": "Libraries",
+      "url": "https://github.com/1uv0cean/blood-hangul",
+      "image": "https://raw.githubusercontent.com/1uv0cean/blood-hangul/v0.2.0/web/mark.svg",
+      "description": "Searches Korean text using initial consonants and full syllables in the same query. Returns UTF-8 byte ranges for highlighting."
+    },
+    {
       "name": "blood-hnsw",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-hnsw",
