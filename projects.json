@@ -94,6 +94,13 @@
       "description": "Shows which program is using a port on Windows, and closes it after asking."
     },
     {
+      "name": "brsync",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/isturiz/brsync",
+      "description": "An early port of rsync that speaks its wire protocol, so the other end can be stock rsync. Not yet for data you can't lose."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -179,6 +186,13 @@
       "subcategory": "Command Line",
       "url": "https://github.com/Den1zzDev/Term1zz",
       "description": "Sets up a terminal on Linux and macOS: installs command-line tools, applies themes and links dotfiles, with backups."
+    },
+    {
+      "name": "zoxblood",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/isturiz/zoxblood",
+      "description": "A port of zoxide that jumps to the directories you use most. It shares zoxide's database, so both work side by side, and understands typos."
     },
     {
       "name": "Atoll",
