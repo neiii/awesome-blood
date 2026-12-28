@@ -274,8 +274,16 @@
       "url": "https://github.com/shanmukh05/BloodLFM",
       "description": "Runs the LFM3-1.7B language model locally, with an HTTP server and a horror-themed chat page."
     },
+    
     {
-      "name": "bloody-tokens",
+      "name": "bloodwall",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/yanstd888/bloodwall",
+      "description": "Local firewall between a coding agent and the model: secret redaction in tool output, credential-path guard, MCP/skill scan with hash pins, honest cost report."
+    },
+  
+      {     "name": "bloody-tokens",
       "category": "Programs",
       "subcategory": "Developer Tools",
       "url": "https://github.com/mixlayer/bloody-tokens",
