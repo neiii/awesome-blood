@@ -506,6 +506,14 @@
       "description": "A public transport journey planner that runs locally on GTFS timetables."
     },
     {
+      "name": "Notchularity",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/kpostaagasi/notchularity",
+      "image": "https://raw.githubusercontent.com/kpostaagasi/notchularity/HEAD/docs/logo.png",
+      "description": "A macOS notch app that puts windows away and brings them back at a chosen time or when an app opens."
+    },
+    {
       "name": "Omashop",
       "category": "Programs",
       "subcategory": "Productivity",
