@@ -37,6 +37,13 @@
       "description": "A parallel, drop-in replacement for fd that honours .gitignore, .ignore and .fdignore and supports fd's file types, filters and exec."
     },
     {
+      "name": "bfff",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ManzoliW/bfff",
+      "description": "A typo-tolerant fuzzy file finder and plain-text grep for Linux, ported from the search core of fff."
+    },
+    {
       "name": "bgrep",
       "category": "Programs",
       "subcategory": "Command Line",
