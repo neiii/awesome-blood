@@ -101,7 +101,7 @@
       "image": "https://raw.githubusercontent.com/OneNoted/blood-lantern/HEAD/site/mark.svg",
       "description": "A local full-text search engine for source trees, manuals and archives, with saved indexes."
     },
-        {
+    {
       "name": "mrkdwn",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -757,7 +757,7 @@
       "url": "https://github.com/arch-fan/blood-brotli",
       "description": "A Brotli encoder with levels 0 to 11, streams and dictionaries. It can also be built as a C library with the functions of libbrotlienc."
     },
-        {
+    {
       "name": "blood-contrib",
       "category": "Libraries",
       "url": "https://github.com/yuseferi/blood-contrib",
@@ -1174,7 +1174,7 @@
       "url": "https://github.com/yuseferi/blood-apidiff",
       "description": "Compares two versions of a Blood package and reports which API changes break its users, with rules checked against the compiler."
     },
-        {
+    {
       "name": "blood-bindgen",
       "category": "Tooling",
       "url": "https://github.com/DiegoCraft26/blood-bindgen",
@@ -1186,7 +1186,7 @@
       "url": "https://github.com/yuseferi/blood-compat",
       "description": "Type-checks community projects with several Blood releases and compares the results, to show which ones a new release broke."
     },
-        {
+    {
       "name": "blood-flake",
       "category": "Tooling",
       "url": "https://github.com/itsethandev/blood-flake",
@@ -1198,7 +1198,7 @@
       "url": "https://github.com/MoviaQ/blood-repl",
       "description": "An interactive prompt for Blood that evaluates expressions and keeps your definitions between lines."
     },
-            {
+    {
       "name": "bloodup",
       "category": "Tooling",
       "url": "https://github.com/gonzalogjuka/bloodup",
