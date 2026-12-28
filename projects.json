@@ -1391,6 +1391,20 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "Switchyard",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/aadct/switchyard",
+      "description": "Loopback TCP/HTTP chaos proxy in Blood 0.0.25 with a live railway-interlocking web panel (local-dev only, no TLS)."
+    },
+    {
+      "name": "QR2953",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/aadct/qr2953",
+      "description": "Reproducible freestanding WebAssembly size and speed benchmark comparing Blood 0.0.25, Rust, and Zig against the 2,953-byte QR v40-L limit."
     }
   ]
 }
