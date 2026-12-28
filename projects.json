@@ -319,6 +319,13 @@
       "description": "A circuit simulator for exploring small analog designs described in text files."
     },
     {
+      "name": "Gambit",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/gambit-agent/gambit",
+      "description": "A coding agent for the terminal that works with hosted or local models, runs teams of agents, and can undo a message together with the file changes it caused."
+    },
+    {
       "name": "Hearth",
       "category": "Programs",
       "subcategory": "Developer Tools",
