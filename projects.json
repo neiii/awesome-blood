@@ -275,6 +275,13 @@
       "description": "Runs the LFM3-1.7B language model locally, with an HTTP server and a horror-themed chat page."
     },
     {
+      "name": "BloodLoss",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/LevitateOS/blood",
+      "description": "Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back."
+    },
+    {
       "name": "bloody-tokens",
       "category": "Programs",
       "subcategory": "Developer Tools",
