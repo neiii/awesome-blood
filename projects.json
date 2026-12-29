@@ -289,6 +289,14 @@
       "description": "Builds Linux OCI images from Dockerfiles without Docker, BuildKit or a daemon."
     },
     {
+      "name": "BReview",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/raheelriax/breview",
+      "image": "https://raw.githubusercontent.com/raheelriax/breview/HEAD/assets/logo.png",
+      "description": "A Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff."
+    },
+    {
       "name": "Casket",
       "category": "Programs",
       "subcategory": "Developer Tools",
