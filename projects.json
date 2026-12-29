@@ -1025,6 +1025,13 @@
       "description": "A framework for durable agents, workflows and graphs that runs natively and on Cloudflare Workers, Vercel, Netlify and Deno."
     },
     {
+      "name": "bloody-metal",
+      "category": "Libraries",
+      "url": "https://github.com/poise52/bloody-metal",
+      "image": "https://raw.githubusercontent.com/poise52/bloody-metal/main/docs/media/mesh_or_rt.png",
+      "description": "Native Metal 4 (MTL4*) bindings for Blood on Apple Silicon with linear GPU handles, mesh shaders, acceleration structures, timestamp counters, and an optional AppKit window layer."
+    },
+    {
       "name": "bloodywasm",
       "category": "Libraries",
       "url": "https://github.com/ilyasakin/bloodywasm",
