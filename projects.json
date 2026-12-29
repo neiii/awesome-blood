@@ -994,6 +994,12 @@
       "description": "A Discord library that stays close to Discord's own API, with typed slash commands, buttons and modals, automatic rate limiting and sharding, and an optional server cache."
     },
     {
+      "name": "bloodgram",
+      "category": "Libraries",
+      "url": "https://github.com/BlindMaster24/bloodgram",
+      "description": "A typed Telegram Bot API 10.5 framework with generated methods, dispatcher, FSM, polling and webhooks."
+    },
+    {
       "name": "BloodGraph",
       "category": "Libraries",
       "url": "https://github.com/oieduardorabelo/bloodgraph",
@@ -1004,6 +1010,12 @@
       "category": "Libraries",
       "url": "https://github.com/snkh0111/BloodModel",
       "description": "Ranks options scored on several criteria, using entropy weighting and TOPSIS."
+    },
+    {
+      "name": "bloodmt",
+      "category": "Libraries",
+      "url": "https://github.com/BlindMaster24/bloodmt",
+      "description": "An MTProto 2.0 client framework with deterministic TL codecs, cryptography, auth flows, transports and updates."
     },
     {
       "name": "BloodRDP",
