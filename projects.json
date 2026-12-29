@@ -1176,6 +1176,12 @@
       "description": "A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse."
     },
     {
+      "name": "SinewKit",
+      "category": "Libraries",
+      "url": "https://github.com/ruiribeiro04/sinewkit",
+      "description": "Android-first UI framework for Blood with card transforms and interactive reading and recall controls."
+    },
+    {
       "name": "Spatter",
       "category": "Libraries",
       "url": "https://github.com/rvcas/spatter",
