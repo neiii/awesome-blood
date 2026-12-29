@@ -87,6 +87,13 @@
       "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Try it at ilyasakin.dev/bloodkit."
     },
     {
+      "name": "BloodShell",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/0x7C2f/bloodshell",
+      "description": "A minimal native GPU terminal emulator for Wayland and Linux built with wgpu-native v29, a Blood crimson default theme, native /proc startup splash, and scriptable CLI."
+    },
+    {
       "name": "bport",
       "category": "Programs",
       "subcategory": "Command Line",
