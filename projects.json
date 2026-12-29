@@ -767,6 +767,12 @@
       "description": "A scripting language with a bytecode compiler, stack machine and diagnostics."
     },
     {
+      "name": "aortix",
+      "category": "Libraries",
+      "url": "https://github.com/pichxyaponn/aortix",
+      "description": "Zero-dependency HTTP/1.1 web framework for Blood with AOT static dispatch, bounded chunked decoding, gzip compression, runtime 422 schema validation, OpenAPI 3.1, and Scalar UI."
+    },
+    {
       "name": "Batatui",
       "category": "Libraries",
       "url": "https://github.com/orhun/batatui",
