@@ -1302,6 +1302,12 @@
       "description": "Ports pure Python, Go, TypeScript and Rust functions to Blood, checks each against the original and benchmarks both. Written in Blood."
     },
     {
+      "name": "Setup Blood Verified",
+      "category": "Tooling",
+      "url": "https://github.com/AkashPriyadarshii/setup-blood",
+      "description": "Composite GitHub Action installing official Blood releases with fresh SHA-256 verification and archive-only caching across Linux, macOS, and Windows."
+    },
+    {
       "name": "tree-sitter-blood",
       "category": "Tooling",
       "url": "https://github.com/anomalyco/tree-sitter-blood",
