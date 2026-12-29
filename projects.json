@@ -491,6 +491,13 @@
       "description": "Three small homelab services ported from Python: a CalDAV bridge and an update manager for Homarr dashboards, and Immich album sync by face."
     },
     {
+      "name": "Hyssop",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/nathanhoulamy/hyssop",
+      "description": "A PDF reader for macOS with Vim motions, highlights and notes."
+    },
+    {
       "name": "Napkin",
       "category": "Programs",
       "subcategory": "Productivity",
