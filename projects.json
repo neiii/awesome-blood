@@ -1202,6 +1202,12 @@
       "description": "An experimental Temporal SDK: write workflows in Blood and connect directly over gRPC."
     },
     {
+      "name": "ThreeBlood",
+      "category": "Libraries",
+      "url": "https://github.com/ThreeNativeHQ/threeblood",
+      "description": "A port of the Three.js r188 API on WebGPU, for the browser and native Linux."
+    },
+    {
       "name": "totem",
       "category": "Libraries",
       "url": "https://github.com/neiii/blood-totem",
