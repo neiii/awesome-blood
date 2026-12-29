@@ -58,6 +58,13 @@
       "description": "A timeline of when your Linux laptop was awake, asleep, off or died, with what sleep costs the battery, read from the systemd logs it already keeps."
     },
     {
+      "name": "bleedability",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/v2nt/bleedability",
+      "description": "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+    },
+    {
       "name": "bless",
       "category": "Programs",
       "subcategory": "Command Line",
