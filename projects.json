@@ -225,6 +225,13 @@
       "description": "A headless browser for scraping and automation that outputs HTML, Markdown and screenshots, and works with Playwright, Puppeteer, Selenium and MCP."
     },
     {
+      "name": "blood-dav",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/blood-labs/blood-dav",
+      "description": "A local WebDAV server for testing how sync clients handle file locks and conflicting edits."
+    },
+    {
       "name": "blood-hadolint",
       "category": "Programs",
       "subcategory": "Developer Tools",
