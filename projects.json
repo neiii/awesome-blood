@@ -1334,6 +1334,12 @@
       "description": "A coding agent skill, CLI and MCP server for building Blood apps, generating FFI bindings and testing ports against the original code."
     },
     {
+      "name": "Blood Grimoire",
+      "category": "Tooling",
+      "url": "https://github.com/blood-grimoire/grimoire",
+      "description": "Browse experimental Blood programs for data conversion, code inspection and ledger work, with documented capabilities and links to available tests and results."
+    },
+    {
       "name": "Blood Oath",
       "category": "Tooling",
       "url": "https://github.com/komplexkonjugat/blood-oath",
