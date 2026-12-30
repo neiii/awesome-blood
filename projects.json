@@ -1233,6 +1233,13 @@
       "description": "Homebrew formulae for each Blood tool, plus blood-tools to install all five at once: brew install anomalyco/tap/blood-tools."
     },
     {
+      "name": "Aorta",
+      "category": "Tooling",
+      "url": "https://github.com/CoreyRo/Aorta",
+      "image": "https://raw.githubusercontent.com/CoreyRo/Aorta/HEAD/assets/Aorta-icon.svg",
+      "description": "A command-line AI coding harness for Windows that looks up Blood APIs, proposes edits and uses compiler diagnostics and test failures to guide repairs."
+    },
+    {
       "name": "Blood Anything",
       "category": "Tooling",
       "url": "https://github.com/cmdr-chara/blood-anything",
