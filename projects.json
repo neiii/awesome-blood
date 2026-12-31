@@ -523,6 +523,14 @@
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
     },
     {
+      "name": "BloodTray",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/PranshuBasak/BloodTray",
+      "image": "https://raw.githubusercontent.com/PranshuBasak/BloodTray/HEAD/assets/mark.png",
+      "description": "A Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT."
+    },
+    {
       "name": "Claret",
       "category": "Programs",
       "subcategory": "Productivity",
@@ -605,14 +613,6 @@
       "subcategory": "Productivity",
       "url": "https://github.com/anomalyco/switchblade",
       "description": "Anomaly's keyboard launcher for macOS, Windows and Linux: open apps, find files, search the clipboard and get quick answers."
-    },
-    {
-      "name": "Traylit",
-      "category": "Programs",
-      "subcategory": "Productivity",
-      "url": "https://github.com/PranshuBasak/Traylit",
-      "image": "https://raw.githubusercontent.com/PranshuBasak/Traylit/HEAD/assets/mark.png",
-      "description": "A Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
     },
     {
       "name": "venna",
