@@ -1492,6 +1492,66 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "blood-a2a",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-a2a",
+      "description": "Pure-Blood Agent2Agent (A2A v0.1.0) SDK with Agent Card validation, typed task state machine, algebraic-effect capability sandbox, and zero-import WASM playground (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-acp",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-acp",
+      "description": "Pure-Blood Agent Client Protocol (ACP v1) SDK with algebraic-effect PathJail sandboxing, SessionStore replay, NDJSON framing, and zero-import WASM playground (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-agent-suite",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-agent-suite",
+      "description": "Six zero-capability pure-Blood AI agent engines (DAP 1.68, AG-UI/RFC 6902, linear-type UCAN, SCXML statecharts, in-toto/SLSA DSSE, mesh router) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-biosignals",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-biosignals",
+      "description": "Six zero-capability pure-Blood biosignal and biostatistics engines (linear-type SDC/DP, biostat, BIDS, WFDB/ECG, XDF, C3D) for synthetic/public data with a zero-import WASM studio (pre-alpha, non-diagnostic, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-dev-engines",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-dev-engines",
+      "description": "Six zero-capability pure-Blood developer and security engines (Sugiyama DAG layout, GitHub Actions SARIF auditor, ReDoS analyzer, PubGrub solver, WASM auditor, Blood doctor) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-edf",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-edf",
+      "description": "Zero-capability pure-Blood EDF/EDF+/BDF-24 biosignal binary parser with Radix-2 FFT and Welch PSD spectral engine plus a zero-import WASM playground (pre-alpha, non-diagnostic, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-fhir",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-fhir",
+      "description": "Zero-capability pure-Blood HL7 FHIR R4 validator and HIPAA Safe Harbor de-identification engine for synthetic fixtures with a zero-import WASM playground (pre-alpha, non-diagnostic, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-lsp",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-lsp",
+      "description": "Pure-Blood Language Server Protocol (LSP 3.17) Content-Length framing, UTF-16 incremental document sync, algebraic-effect Transport kit, and zero-import WASM inspector (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-policy",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-policy",
+      "description": "Zero-capability pure-Blood declarative Cedar-inspired policy-as-code and AI agent tool-firewall engine with pkg/verify deny-overrides proofs and zero-import WASM evaluator (pre-alpha, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-science-kit",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-science-kit",
+      "description": "Six zero-capability pure-Blood science and telemetry engines (OpenSMILES/SDF mol, HGVS/CPIC, CDISC/XPT, CSL citeproc, MAVLink geofence, clinical units) with a zero-import WASM studio (pre-alpha, educational/non-diagnostic, Blood 0.0.28)."
     }
   ]
 }
