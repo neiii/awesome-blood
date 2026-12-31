@@ -1143,7 +1143,7 @@
       "name": "capillary",
       "category": "Libraries",
       "url": "https://github.com/MiraBuildsAI/capillary",
-      "description": "An embedded graph database that keeps nodes and links on disk, with typed queries, shortest paths and a small part of Cypher. Early and experimental."
+      "description": "An embedded graph database that keeps nodes and links on disk and speaks real Cypher, with shortest paths, transactions and answers from all cores. Early and experimental."
     },
     {
       "name": "clot",
