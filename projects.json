@@ -1177,6 +1177,12 @@
       "description": "An experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing."
     },
     {
+      "name": "Hematite",
+      "category": "Libraries",
+      "url": "https://github.com/desboisGIT/hematite",
+      "description": "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and gradients."
+    },
+    {
       "name": "hnsw",
       "category": "Libraries",
       "url": "https://github.com/superintelligenceco/hnsw",
