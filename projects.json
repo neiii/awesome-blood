@@ -1271,6 +1271,12 @@
       "description": "A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse."
     },
     {
+      "name": "SerumUI",
+      "category": "Libraries",
+      "url": "https://github.com/rishabhx29/serumui",
+      "description": "A copy-paste UI component library and registry for Blood: 151 components built on pkg/ui and ui.kit, six palettes and 30 shaders, with a browser showcase at serumbits.pages.dev and a native gallery."
+    },
+    {
       "name": "Spatter",
       "category": "Libraries",
       "url": "https://github.com/rvcas/spatter",
