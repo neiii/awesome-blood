@@ -523,6 +523,13 @@
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
     },
     {
+      "name": "Bloodsheet",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/santhoshkammari/bloodsheet",
+      "description": "A native Linux spreadsheet that opens CSV, XLSX and Parquet files."
+    },
+    {
       "name": "Claret",
       "category": "Programs",
       "subcategory": "Productivity",
