@@ -463,6 +463,13 @@
       "description": "Runs the Muse Glimmer 1.5 30B model on Apple silicon with Metal."
     },
     {
+      "name": "Plasma for Docker",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/omnilertlab/plasma",
+      "description": "A 0.91 MB native terminal dashboard for Docker, Podman, Colima and OrbStack with live RAM/disk per container, one-click reclaim with exact preview, and a built-in MCP server for AI agents."
+    },
+    {
       "name": "Ridgeline",
       "category": "Programs",
       "subcategory": "Developer Tools",
