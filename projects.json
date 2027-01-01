@@ -584,6 +584,13 @@
       "description": "A shopping app for Linux and macOS with a curated set of animal-free products, search by image across Shopify stores and price-drop alerts."
     },
     {
+      "name": "PicoFrame",
+      "category": "Programs",
+      "subcategory": "Productivity",
+      "url": "https://github.com/viktor-silakov/picoframe",
+      "description": "A remote desktop host and viewer for Apple silicon Macs, with a WebRTC stack ported from C. Its cryptography is unaudited."
+    },
+    {
       "name": "PipeDown",
       "category": "Programs",
       "subcategory": "Productivity",
