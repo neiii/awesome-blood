@@ -338,6 +338,13 @@
       "description": "Runs the LFM3-1.7B language model locally, with an HTTP server and a horror-themed chat page."
     },
     {
+      "name": "bloodtype",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/TheFreeIntelligenceCompany/bloodtype",
+      "description": "Typo, a terminal coding agent written in Blood."
+    },
+    {
       "name": "bloody-tokens",
       "category": "Programs",
       "subcategory": "Developer Tools",
