@@ -1202,6 +1202,13 @@
       "description": "An experimental SDK for the Inboxjot email API: send mail, manage contacts and campaigns, read inboxes and verify webhooks."
     },
     {
+      "name": "Kardio",
+      "category": "Libraries",
+      "url": "https://github.com/dzmitrys-dev/kardio",
+      "image": "https://raw.githubusercontent.com/dzmitrys-dev/kardio/HEAD/site/public/favicon.svg",
+      "description": "A pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches."
+    },
+    {
       "name": "libphonenumber.blood",
       "category": "Libraries",
       "url": "https://github.com/distortriver/libphonenumber.blood",
