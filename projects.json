@@ -1177,6 +1177,12 @@
       "description": "An experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing."
     },
     {
+      "name": "heme (MuhammadSadiyev)",
+      "category": "Libraries",
+      "url": "https://github.com/MuhammadSadiyev/heme",
+      "description": "A pre-alpha full-stack framework for Blood with 30 zero-FFI Wasm-ready packages, auth, admin exports, SSE live patches, SQL job queues and a CLI."
+    },
+    {
       "name": "hnsw",
       "category": "Libraries",
       "url": "https://github.com/superintelligenceco/hnsw",
