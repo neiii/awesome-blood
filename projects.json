@@ -856,6 +856,12 @@
       "description": "An experimental SDK for the Bento email API: send mail, manage subscribers and track events."
     },
     {
+      "name": "bfuser",
+      "category": "Libraries",
+      "url": "https://github.com/vinimdocarmo/bfuser",
+      "description": "Userspace filesystem (FUSE) library for Blood on GNU/Linux."
+    },
+    {
       "name": "bgpu",
       "category": "Libraries",
       "url": "https://github.com/Joseluk/bgpu",
