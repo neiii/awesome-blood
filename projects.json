@@ -799,6 +799,14 @@
       "description": "Red Matrix rain in the browser where every column is a poem, written as it falls by a very small language model."
     },
     {
+      "name": "blood-garden",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/rchasman/blood-garden",
+      "description": "Browser botanical transect of 524,288 plants trained by a 7,456-parameter transformer inspired by microgpt-blood, compiled to zero-import SIMD128 WebAssembly and rendered on WebGPU.",
+      "image": "https://raw.githubusercontent.com/rchasman/blood-garden/main/docs/screenshot.png"
+    },
+    {
       "name": "bloodkey-rp2350",
       "category": "Programs",
       "subcategory": "Demos & Examples",
