@@ -1164,6 +1164,12 @@
       "description": "Live web apps in the style of Elm that run on the server and keep every open tab in sync, with no JavaScript to write. Experimental."
     },
     {
+      "name": "fibrine",
+      "category": "Libraries",
+      "url": "https://github.com/elcoosp/fibrine",
+      "description": "CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language."
+    },
+    {
       "name": "gdblood",
       "category": "Libraries",
       "url": "https://github.com/Den1zzDev/gdblood",
