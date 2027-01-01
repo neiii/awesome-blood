@@ -487,6 +487,14 @@
       "description": "A grammar toolkit that generates standalone Blood parsers and helps debug LR conflicts."
     },
     {
+      "name": "Sweat Hub",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/shorastes/sweat",
+      "image": "https://raw.githubusercontent.com/shorastes/sweat/HEAD/ui/assets/logo.svg",
+      "description": "Local-first agent hub and MCP gateway that validates, audits, locks and syncs SKILL.md skills, instructions and MCP servers across 14 AI coding agents from one sweat.yaml."
+    },
+    {
       "name": "Thermite",
       "category": "Programs",
       "subcategory": "Developer Tools",
