@@ -150,6 +150,13 @@
       "description": "Shows which program is using a file or folder on Windows, and closes it after asking."
     },
     {
+      "name": "Cadaver",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/Archee-Studio/cadaver",
+      "description": "The headless CAD CLI for agents. Reads, edits, converts and renders DWG and DXF."
+    },
+    {
       "name": "ccsync",
       "category": "Programs",
       "subcategory": "Command Line",
