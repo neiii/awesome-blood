@@ -955,6 +955,13 @@
       "description": "Nearest-neighbour search over vectors with an HNSW index, optional 8-bit quantization and saving to disk."
     },
     {
+      "name": "blood-i18n",
+      "category": "Libraries",
+      "url": "https://github.com/FernandoX7/blood-i18n",
+      "image": "https://raw.githubusercontent.com/FernandoX7/blood-i18n/HEAD/assets/blood-i18n-mark.svg",
+      "description": "Pure-Blood i18n (caps: [], zero FFI, 0-import WebAssembly): CLDR plurals, dates, units and exact Decimal currencies, UCA collation, MessageFormat 2.0, catalog codegen, and time/HTTP/UI/TUI bridges."
+    },
+    {
       "name": "blood-inertia",
       "category": "Libraries",
       "url": "https://github.com/logres-io/blood-inertia",
