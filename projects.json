@@ -1271,6 +1271,13 @@
       "description": "A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse."
     },
     {
+      "name": "Rubro",
+      "category": "Libraries",
+      "url": "https://github.com/caionunespn/rubro",
+      "image": "https://raw.githubusercontent.com/caionunespn/rubro/HEAD/site/src/public/brand/symbol-light.svg",
+      "description": "Early alpha UI components for Blood Native and blood-web apps. A command copies each one into the app as a source file you can edit."
+    },
+    {
       "name": "Spatter",
       "category": "Libraries",
       "url": "https://github.com/rvcas/spatter",
