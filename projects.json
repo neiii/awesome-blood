@@ -876,6 +876,12 @@
       "description": "The official package index: more than 90 libraries for UI, SQL, HTTP, data formats, compression, text, graphics and more."
     },
     {
+      "name": "blood-acp",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-acp",
+      "description": "Pure-Blood Agent Client Protocol (ACP v1) SDK with algebraic-effect PathJail sandboxing, SessionStore replay, native .Stdio NDJSON framing, and a zero-import WASM playground (v0.9.1 pre-1.0, Blood 0.0.28)."
+    },
+    {
       "name": "blood-actor",
       "category": "Libraries",
       "url": "https://github.com/logres-io/blood-actor",
