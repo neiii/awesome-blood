@@ -1518,6 +1518,12 @@
       "description": "Six zero-capability pure-Blood biosignal and biostatistics engines (linear-type SDC/DP, biostat, BIDS, WFDB/ECG, XDF, C3D) for synthetic/public data with a zero-import WASM studio (pre-alpha, non-diagnostic, Blood 0.0.28)."
     },
     {
+      "name": "blood-clinical-neuro",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-clinical-neuro",
+      "description": "Six zero-capability pure-Blood synthetic clinical, neuroimaging, and neurology reference engines (NIfTI-1, HL7v2 allowlist scrub, 3-axis tremor PSD, calibration/conformal, PK/PD, VCF/FASTQ QC) with a zero-import WASM studio (pre-alpha, educational/non-diagnostic, Blood 0.0.28)."
+    },
+    {
       "name": "blood-dev-engines",
       "category": "Libraries",
       "url": "https://github.com/mehdifanai/blood-dev-engines",
@@ -1534,6 +1540,12 @@
       "category": "Libraries",
       "url": "https://github.com/mehdifanai/blood-fhir",
       "description": "Zero-capability pure-Blood HL7 FHIR R4 validator and HIPAA Safe Harbor de-identification engine for synthetic fixtures with a zero-import WASM playground (pre-alpha, non-diagnostic, Blood 0.0.28)."
+    },
+    {
+      "name": "blood-formal-specs",
+      "category": "Libraries",
+      "url": "https://github.com/mehdifanai/blood-formal-specs",
+      "description": "Six zero-capability pure-Blood defensive formal verification and compliance engines (stratified Datalog, Petri nets, JMESPath, OpenFeature, CVSS v3.1/v4.0, OSCAL v1.1.2) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
     },
     {
       "name": "blood-lsp",
