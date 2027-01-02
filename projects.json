@@ -1245,6 +1245,12 @@
       "description": "Reads JSON while it is still arriving, one chunk at a time. Experimental."
     },
     {
+      "name": "phonema",
+      "category": "Libraries",
+      "url": "https://github.com/tedin7/phonema",
+      "description": "A Whisper GGML speech-to-text inference engine and sub-4-bit Walsh-Hadamard model compressor with zero FFI, zero unsafe code and zero host I/O."
+    },
+    {
       "name": "PostShiba for Blood",
       "category": "Libraries",
       "url": "https://github.com/postshiba/postshiba-blood",
