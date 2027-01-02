@@ -1377,6 +1377,12 @@
       "description": "The official TextMate grammar, for VS Code and highlighters such as Shiki."
     },
     {
+      "name": "BloodBank",
+      "category": "Tooling",
+      "url": "https://github.com/doolbdev/bloodbank",
+      "description": "Open-source app catalog, auto-discovery radar, static JSON API, RSS feed, and native Blood CLI for discovering and installing Blood apps (pre-alpha; remote downloads delegate to system curl and sha256sum)."
+    },
+    {
       "name": "bloodup",
       "category": "Tooling",
       "url": "https://github.com/gonzalogjuka/bloodup",
