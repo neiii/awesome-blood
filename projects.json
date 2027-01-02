@@ -194,6 +194,13 @@
       "description": "Finds broken wikilinks, missing headings and duplicate titles in a Markdown vault, without changing anything."
     },
     {
+      "name": "pdfblood",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ohernandezdev/pdfblood",
+      "description": "Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms."
+    },
+    {
       "name": "Quarry",
       "category": "Programs",
       "subcategory": "Command Line",
