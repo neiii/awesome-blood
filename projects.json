@@ -876,16 +876,10 @@
       "description": "The official package index: more than 90 libraries for UI, SQL, HTTP, data formats, compression, text, graphics and more."
     },
     {
-      "name": "blood-a2a",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-a2a",
-      "description": "Pure-Blood Agent2Agent (A2A v0.1.0) SDK with Agent Card validation, typed task state machine, algebraic-effect capability sandbox, and zero-import WASM playground (pre-alpha, Blood 0.0.28)."
-    },
-    {
       "name": "blood-acp",
       "category": "Libraries",
       "url": "https://github.com/mehdifanai/blood-acp",
-      "description": "Pure-Blood Agent Client Protocol (ACP v1) SDK with algebraic-effect PathJail sandboxing, SessionStore replay, NDJSON framing, and zero-import WASM playground (pre-alpha, Blood 0.0.28)."
+      "description": "Pure-Blood Agent Client Protocol (ACP v1) SDK with algebraic-effect PathJail sandboxing, SessionStore replay, native .Stdio NDJSON framing, and a zero-import WASM playground (v0.9.1 pre-1.0, Blood 0.0.28)."
     },
     {
       "name": "blood-actor",
@@ -894,22 +888,10 @@
       "description": "Durable actors in SQLite or PostgreSQL that handle one message at a time and save state, messages and timers together. Experimental."
     },
     {
-      "name": "blood-agent-suite",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-agent-suite",
-      "description": "Six zero-capability pure-Blood AI agent engines (DAP 1.68, AG-UI/RFC 6902, linear-type UCAN, SCXML statecharts, in-toto/SLSA DSSE, mesh router) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
-    },
-    {
       "name": "blood-aws",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-aws",
       "description": "Signs AWS requests and presigned URLs, and builds and reads S3 requests."
-    },
-    {
-      "name": "blood-biosignals",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-biosignals",
-      "description": "Six zero-capability pure-Blood biosignal and biostatistics engines (linear-type SDC/DP, biostat, BIDS, WFDB/ECG, XDF, C3D) for synthetic/public data with a zero-import WASM studio (pre-alpha, non-diagnostic, Blood 0.0.28)."
     },
     {
       "name": "blood-bm25",
@@ -922,12 +904,6 @@
       "category": "Libraries",
       "url": "https://github.com/arch-fan/blood-brotli",
       "description": "A Brotli encoder with levels 0 to 11, streams and dictionaries. It can also be built as a C library with the functions of libbrotlienc."
-    },
-    {
-      "name": "blood-clinical-neuro",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-clinical-neuro",
-      "description": "Six zero-capability pure-Blood synthetic clinical, neuroimaging, and neurology reference engines (NIfTI-1, HL7v2 allowlist scrub, 3-axis tremor PSD, calibration/conformal, PK/PD, VCF/FASTQ QC) with a zero-import WASM studio (pre-alpha, educational/non-diagnostic, Blood 0.0.28)."
     },
     {
       "name": "blood-contrib",
@@ -948,12 +924,6 @@
       "description": "An unofficial Datastar package that updates pages with HTML and signals over Blood's own HTTP server. Experimental."
     },
     {
-      "name": "blood-dev-engines",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-dev-engines",
-      "description": "Six zero-capability pure-Blood developer and security engines (Sugiyama DAG layout, GitHub Actions SARIF auditor, ReDoS analyzer, PubGrub solver, WASM auditor, Blood doctor) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
-    },
-    {
       "name": "blood-dotenv",
       "category": "Libraries",
       "url": "https://github.com/oieduardorabelo/blood-dotenv",
@@ -967,28 +937,10 @@
       "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
     },
     {
-      "name": "blood-edf",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-edf",
-      "description": "Zero-capability pure-Blood EDF/EDF+/BDF-24 biosignal binary parser with Radix-2 FFT and Welch PSD spectral engine plus a zero-import WASM playground (pre-alpha, non-diagnostic, Blood 0.0.28)."
-    },
-    {
-      "name": "blood-fhir",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-fhir",
-      "description": "Zero-capability pure-Blood HL7 FHIR R4 validator and HIPAA Safe Harbor de-identification engine for synthetic fixtures with a zero-import WASM playground (pre-alpha, non-diagnostic, Blood 0.0.28)."
-    },
-    {
       "name": "blood-font-raster",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-font-raster",
       "description": "Draws anti-aliased text from TrueType, OpenType and WOFF fonts, with glyph caching and CSS-style font selection."
-    },
-    {
-      "name": "blood-formal-specs",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-formal-specs",
-      "description": "Six zero-capability pure-Blood defensive formal verification and compliance engines (stratified Datalog, Petri nets, JMESPath, OpenFeature, CVSS v3.1/v4.0, OSCAL v1.1.2) with a zero-import WASM studio (pre-alpha, Blood 0.0.28)."
     },
     {
       "name": "blood-geo",
@@ -1027,12 +979,6 @@
       "description": "Write NVIDIA GPU kernels in Blood, inspect their PTX and launch them through the CUDA driver API."
     },
     {
-      "name": "blood-lsp",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-lsp",
-      "description": "Pure-Blood Language Server Protocol (LSP 3.17) Content-Length framing, UTF-16 incremental document sync, algebraic-effect Transport kit, and zero-import WASM inspector (pre-alpha, Blood 0.0.28)."
-    },
-    {
       "name": "blood-math3d",
       "category": "Libraries",
       "url": "https://github.com/yusakman/blood-math3d",
@@ -1052,12 +998,6 @@
       "description": "Accounts and sign-in for Blood apps, in the spirit of Better Auth: passwords, sessions and GitHub sign-in in your own SQLite or PostgreSQL. Early, not for production."
     },
     {
-      "name": "blood-policy",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-policy",
-      "description": "Zero-capability pure-Blood declarative Cedar-inspired policy-as-code and AI agent tool-firewall engine with pkg/verify deny-overrides proofs and zero-import WASM evaluator (pre-alpha, Blood 0.0.28)."
-    },
-    {
       "name": "blood-qr",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-qr",
@@ -1068,12 +1008,6 @@
       "category": "Libraries",
       "url": "https://github.com/logres-io/blood-raft",
       "description": "Raft consensus with elections, snapshots and a crash-safe file store; the core does no I/O, so you bring the network. Experimental."
-    },
-    {
-      "name": "blood-science-kit",
-      "category": "Libraries",
-      "url": "https://github.com/mehdifanai/blood-science-kit",
-      "description": "Six zero-capability pure-Blood science and telemetry engines (OpenSMILES/SDF mol, HGVS/CPIC, CDISC/XPT, CSL citeproc, MAVLink geofence, clinical units) with a zero-import WASM studio (pre-alpha, educational/non-diagnostic, Blood 0.0.28)."
     },
     {
       "name": "blood-sql",
